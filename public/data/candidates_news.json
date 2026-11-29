@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-11-29T04:01:50.285916+09:00",
-  "sourceUpdatedAt": "2026-11-28T16:16:58+00:00",
+  "updatedAt": "2026-11-29T12:52:27.191468+09:00",
+  "sourceUpdatedAt": "2026-11-29T03:36:44+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -29,41 +29,40 @@
       "items": []
     },
     "us_broad": {
-      "avgSentiment": 1.0,
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "topPositiveTitle": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "items": [
+        {
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-11-28T21:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+          "tags": [
+            "market",
+            "us_broad"
+          ]
+        }
+      ]
+    },
+    "us_growth": {
+      "avgSentiment": 0.67,
       "negativeCount": 0,
       "positiveCount": 1,
       "neutralCount": 0,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-      "topPositiveTitle": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-      "items": [
-        {
-          "title": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-11-26T21:59:57+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
-          "tags": [
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        }
-      ]
-    },
-    "us_growth": {
-      "avgSentiment": 0.835,
-      "negativeCount": 0,
-      "positiveCount": 4,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 4,
-      "isStale": false,
       "topNegativeTitle": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-      "topPositiveTitle": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
+      "topPositiveTitle": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
       "items": [
         {
           "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
@@ -76,99 +75,31 @@
             "market",
             "us_growth"
           ]
-        },
-        {
-          "title": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-11-26T23:44:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
-          "tags": [
-            "fx",
-            "gold",
-            "market",
-            "rates",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-11-26T23:53:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
-          "tags": [
-            "gold",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-11-26T21:59:57+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
-          "tags": [
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
         }
       ]
     },
     "global_broad": {
-      "avgSentiment": 0.5,
+      "avgSentiment": 0,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 2,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-      "topPositiveTitle": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-      "items": [
-        {
-          "title": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-11-27T03:33:48+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-          "tags": [
-            "global_broad",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-11-27T22:14:41+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
-          "tags": [
-            "fx",
-            "global_broad",
-            "market"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "gold": {
-      "avgSentiment": 0.447,
+      "avgSentiment": -0.33,
       "negativeCount": 1,
-      "positiveCount": 2,
+      "positiveCount": 0,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-      "topPositiveTitle": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
+      "topPositiveTitle": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
       "items": [
         {
           "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
@@ -180,34 +111,6 @@
           "tags": [
             "gold",
             "market"
-          ]
-        },
-        {
-          "title": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-11-26T23:44:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
-          "tags": [
-            "fx",
-            "gold",
-            "market",
-            "rates",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-11-26T23:53:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
-          "tags": [
-            "gold",
-            "market",
-            "us_growth"
           ]
         }
       ]
@@ -237,15 +140,15 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.22,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-      "topPositiveTitle": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
+      "topPositiveTitle": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
       "items": [
         {
           "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
@@ -258,85 +161,31 @@
             "macro_risk",
             "market"
           ]
-        },
-        {
-          "title": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-11-27T03:33:48+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-          "tags": [
-            "global_broad",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Brazil’s Real Caps Best Week Since 2020 as Trabuco Lifts Mood",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-11-27T01:08:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/brazil-assets-rally-after-lula-names-banker-luiz-carlos-trabuco-cappi-finance-minister",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
         }
       ]
     },
     "fx": {
-      "avgSentiment": 0.67,
+      "avgSentiment": 0,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 2,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-      "topPositiveTitle": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-      "items": [
-        {
-          "title": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-11-27T22:14:41+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
-          "tags": [
-            "fx",
-            "global_broad",
-            "market"
-          ]
-        },
-        {
-          "title": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-11-26T23:44:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
-          "tags": [
-            "fx",
-            "gold",
-            "market",
-            "rates",
-            "us_growth"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "rates": {
-      "avgSentiment": 0.333,
+      "avgSentiment": 0.165,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield",
-      "topPositiveTitle": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
+      "topPositiveTitle": "Travel Demand Holds Despite Higher Prices",
       "items": [
         {
           "title": "Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield",
@@ -361,60 +210,44 @@
             "market",
             "rates"
           ]
-        },
-        {
-          "title": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-11-26T23:44:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
-          "tags": [
-            "fx",
-            "gold",
-            "market",
-            "rates",
-            "us_growth"
-          ]
         }
       ]
     },
     "commodity": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Latest Oil Market News and Analysis for Nov. 27",
-      "topPositiveTitle": "Latest Oil Market News and Analysis for Nov. 27",
-      "items": [
-        {
-          "title": "Latest Oil Market News and Analysis for Nov. 27",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-26T23:05:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/latest-oil-market-news-and-analysis-for-nov-27",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "geopolitical": {
       "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 3,
+      "neutralCount": 5,
       "sourceCount": 3,
-      "itemCount": 3,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
-      "topPositiveTitle": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
+      "topNegativeTitle": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+      "topPositiveTitle": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
       "items": [
+        {
+          "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-11-28T21:37:26+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+          "tags": [
+            "geopolitical",
+            "market"
+          ]
+        },
         {
           "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
           "source": "Bloomberg Economics",
@@ -438,6 +271,19 @@
             "geopolitical",
             "market"
           ]
+        },
+        {
+          "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+          "source": "NHK 経済",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-11-28T23:33:49+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
+          "tags": [
+            "geopolitical",
+            "market"
+          ],
+          "titleJa": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く"
         },
         {
           "title": "山梨県議 ロシアが一方的に併合宣言のウクライナ東部を訪問",
