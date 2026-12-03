@@ -3,22 +3,22 @@
     "schemaVersion": "regime-state-1",
     "kind": "live_regime_state",
     "not_for_trading": false,
-    "generatedAt": "2026-11-29T19:27:47.842986+00:00",
+    "generatedAt": "2026-12-03T13:39:16.348385+00:00",
     "source": "public/data/market_intel.json"
   },
   "regime_state": {
-    "timestamp": "2026-11-29T19:27:47.865024+00:00",
+    "timestamp": "2026-12-03T13:39:16.363565+00:00",
     "current_regime": "uncertain",
-    "consensus": 1.0,
-    "raw_consensus": 1.0,
-    "confidence": 1.0,
+    "consensus": 0.6666666666666666,
+    "raw_consensus": 0.6666666666666666,
+    "confidence": 0.8,
     "is_override": false,
     "is_crisis": false,
     "votes": {
       "rule_based": "uncertain",
       "hmm": [
-        "uncertain",
-        0.9278327153891998
+        "bull_calm",
+        0.9985478505457202
       ],
       "llm": {
         "regime": "uncertain",
@@ -47,20 +47,22 @@
       }
     },
     "structural_changes": [],
-    "vote_count": 3,
+    "vote_count": 2,
     "is_fallback": false,
-    "disagree_layers": [],
+    "disagree_layers": [
+      "hmm"
+    ],
     "hmm_confirmed": false,
     "hmm_is_surrogate": true,
     "llm_is_stub": true,
     "market_data_snapshot": {
-      "vix": 23.81,
-      "nikkei_5d_return": -0.012333,
-      "nikkei_60ma": 63800.2,
-      "nikkei_200ma": 62357.4,
-      "sp500_dd_30d": -0.059259
+      "vix": 20.97,
+      "nikkei_5d_return": 0.071492,
+      "nikkei_60ma": 63457.0,
+      "nikkei_200ma": 62493.3,
+      "sp500_dd_30d": -0.045881
     },
-    "run_date": "2026-11-29",
+    "run_date": "2026-12-03",
     "regime_changed_at": null,
     "previous_regime": null,
     "duration_hours": null

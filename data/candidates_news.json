@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-11-30T04:27:47.766835+09:00",
-  "sourceUpdatedAt": "2026-11-29T17:36:43+00:00",
+  "updatedAt": "2026-12-03T22:39:16.284482+09:00",
+  "sourceUpdatedAt": "2026-12-03T13:24:38+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,35 +17,61 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
+      "avgSentiment": -1.0,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "us_broad": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-      "topPositiveTitle": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "topNegativeTitle": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+      "topPositiveTitle": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
       "items": [
         {
-          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-          "source": "Bloomberg Economics",
+          "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-03T12:47:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        }
+      ]
+    },
+    "us_broad": {
+      "avgSentiment": 0.165,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
+      "isStale": false,
+      "topNegativeTitle": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+      "topPositiveTitle": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
+      "items": [
+        {
+          "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-11-28T21:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+          "publishedAt": "2026-12-03T12:59:38+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
+          "tags": [
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-03T13:11:35+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-fed-isn-t-coming-to-save-this-market-amoroso-says-video",
           "tags": [
             "market",
             "us_broad"
@@ -54,16 +80,80 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "avgSentiment": 0.077,
+      "negativeCount": 1,
+      "positiveCount": 2,
+      "neutralCount": 4,
+      "sourceCount": 2,
+      "itemCount": 7,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
+      "topNegativeTitle": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+      "topPositiveTitle": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+      "items": [
+        {
+          "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-03T12:47:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Robinhood's Guild on Bitcoin Risks and Tech Stocks",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T12:30:40+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/robinhood-s-guild-on-bitcoin-risks-and-tech-stocks-video",
+          "tags": [
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T12:28:35+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
+          "tags": [
+            "market",
+            "rates",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Amazon Adds to Big Tech’s $486 Billion Fundraising Spree",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-02T20:59:22+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree",
+          "tags": [
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.2,
+          "publishedAt": "2026-12-03T11:18:39+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+          "tags": [
+            "macro_risk",
+            "market",
+            "us_growth"
+          ]
+        }
+      ]
     },
     "global_broad": {
       "avgSentiment": 0.0,
@@ -73,16 +163,16 @@
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
-      "topPositiveTitle": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
+      "topNegativeTitle": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
+      "topPositiveTitle": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
       "items": [
         {
-          "title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
+          "title": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T13:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+          "publishedAt": "2026-12-03T12:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/hedge-funds-are-quietly-fueling-wild-swings-in-emerging-markets",
           "tags": [
             "global_broad",
             "market"
@@ -127,48 +217,88 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
+      "avgSentiment": 0.18,
+      "negativeCount": 1,
+      "positiveCount": 1,
       "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
-      "topPositiveTitle": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
+      "topNegativeTitle": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+      "topPositiveTitle": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
       "items": [
         {
-          "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
+          "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T07:51:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+          "tags": [
+            "geopolitical",
+            "macro_risk",
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T06:41:13+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+          "sentiment": "positive",
+          "sentimentScore": 0.2,
+          "publishedAt": "2026-12-03T11:18:39+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
           "tags": [
             "macro_risk",
-            "market"
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-03T04:58:12+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
+          "tags": [
+            "macro_risk",
+            "market",
+            "us_growth"
           ]
         }
       ]
     },
     "fx": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.415,
+      "negativeCount": 2,
       "positiveCount": 0,
-      "neutralCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Turkey Says Local Lira Demand Holds Firm as Reserves Decline: AA",
-      "topPositiveTitle": "Turkey Says Local Lira Demand Holds Firm as Reserves Decline: AA",
+      "topNegativeTitle": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+      "topPositiveTitle": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
       "items": [
         {
-          "title": "Turkey Says Local Lira Demand Holds Firm as Reserves Decline: AA",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T11:33:10+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/turkey-says-local-lira-demand-holds-firm-as-reserves-decline-aa",
+          "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.5,
+          "publishedAt": "2026-12-03T03:33:39+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
+          "tags": [
+            "fx",
+            "market"
+          ]
+        },
+        {
+          "title": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T12:27:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/dangote-s-share-slump-pushes-ghana-to-top-africa-s-stock-markets",
           "tags": [
             "fx",
             "market"
@@ -177,72 +307,87 @@
       ]
     },
     "rates": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
+      "avgSentiment": -0.415,
+      "negativeCount": 3,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "commodity": {
-      "avgSentiment": 0.083,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 3,
+      "neutralCount": 1,
       "sourceCount": 2,
       "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
-      "topPositiveTitle": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
+      "topNegativeTitle": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
+      "topPositiveTitle": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
       "items": [
         {
-          "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T10:53:53+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+          "title": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
           "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T10:41:43+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/russia-s-fuel-shortage-not-being-felt-yet-novak-tells-vesti",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-03T10:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/toronto-home-sales-plunged-in-november-as-rate-hike-put-off-buyers",
           "tags": [
-            "commodity",
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T07:51:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+          "tags": [
             "geopolitical",
-            "market"
+            "macro_risk",
+            "market",
+            "rates"
           ]
         },
         {
-          "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+          "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T01:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T09:43:48+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+          "publishedAt": "2026-12-03T12:28:35+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
           "tags": [
-            "commodity",
-            "market"
+            "market",
+            "rates",
+            "us_growth"
           ]
-        },
+        }
+      ]
+    },
+    "commodity": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+      "topPositiveTitle": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+      "items": [
         {
-          "title": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
+          "title": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-11-29T12:09:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T12:23:28+00:00",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/new-natural-gas-pipelines-will-become-the-key-test-for-us-permitting-bill",
           "tags": [
             "commodity",
             "market"
@@ -251,54 +396,29 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 3,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
-      "topPositiveTitle": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+      "topNegativeTitle": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+      "topPositiveTitle": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
       "items": [
         {
-          "title": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+          "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
           "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-29T10:41:43+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/russia-s-fuel-shortage-not-being-felt-yet-novak-tells-vesti",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T07:51:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
           "tags": [
-            "commodity",
             "geopolitical",
-            "market"
+            "macro_risk",
+            "market",
+            "rates"
           ]
-        },
-        {
-          "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
-          "source": "NHK 経済",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-28T23:33:49+00:00",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
-          "tags": [
-            "geopolitical",
-            "market"
-          ],
-          "titleJa": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く"
-        },
-        {
-          "title": "山梨県議 ロシアが一方的に併合宣言のウクライナ東部を訪問",
-          "source": "NHK 経済",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-11-27T11:50:02+00:00",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261127de82765",
-          "tags": [
-            "geopolitical",
-            "market"
-          ],
-          "titleJa": "山梨県議 ロシアが一方的に併合宣言のウクライナ東部を訪問"
         }
       ]
     }
