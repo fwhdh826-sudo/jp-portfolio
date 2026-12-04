@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-03T22:39:16.284482+09:00",
-  "sourceUpdatedAt": "2026-12-03T13:24:38+00:00",
+  "updatedAt": "2026-12-04T13:40:08.414454+09:00",
+  "sourceUpdatedAt": "2026-12-04T04:26:27+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,23 +17,23 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": -1.0,
-      "negativeCount": 1,
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
-      "topPositiveTitle": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+      "topNegativeTitle": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
+      "topPositiveTitle": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
       "items": [
         {
-          "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+          "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-03T12:47:28+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T02:18:44+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
           "tags": [
             "jp_semiconductor",
             "market",
@@ -43,36 +43,51 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": 0.165,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 1,
+      "avgSentiment": -0.333,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
-      "topPositiveTitle": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
+      "topNegativeTitle": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
+      "topPositiveTitle": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
       "items": [
         {
-          "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+          "title": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-03T12:59:38+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-04T03:02:16+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/yen-risks-further-slide-as-payrolls-loom-after-us-japan-talks",
           "tags": [
+            "fx",
             "market",
             "us_broad"
           ]
         },
         {
-          "title": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
+          "title": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-03T13:11:35+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-fed-isn-t-coming-to-save-this-market-amoroso-says-video",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T04:07:18+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/ubs-s-zuercher-rate-hike-cycle-nearing-end-video",
           "tags": [
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T00:21:01+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
+          "tags": [
+            "macro_risk",
             "market",
             "us_broad"
           ]
@@ -80,23 +95,23 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.077,
-      "negativeCount": 1,
-      "positiveCount": 2,
-      "neutralCount": 4,
+      "avgSentiment": 0.223,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 7,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
-      "topPositiveTitle": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+      "topNegativeTitle": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
+      "topPositiveTitle": "Risky AI Financing Draws Chinese Warning After Market Tumult",
       "items": [
         {
-          "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+          "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-03T12:47:28+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T02:18:44+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
           "tags": [
             "jp_semiconductor",
             "market",
@@ -116,39 +131,13 @@
           ]
         },
         {
-          "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-03T12:28:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
-          "tags": [
-            "market",
-            "rates",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Amazon Adds to Big Tech’s $486 Billion Fundraising Spree",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-02T20:59:22+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree",
-          "tags": [
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
-          "source": "Bloomberg Markets",
+          "title": "Risky AI Financing Draws Chinese Warning After Market Tumult",
+          "source": "Bloomberg Economics",
           "sentiment": "positive",
-          "sentimentScore": 0.2,
-          "publishedAt": "2026-12-03T11:18:39+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-03T03:11:12+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
           "tags": [
-            "macro_risk",
             "market",
             "us_growth"
           ]
@@ -156,31 +145,6 @@
       ]
     },
     "global_broad": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
-      "topPositiveTitle": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
-      "items": [
-        {
-          "title": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-03T12:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/hedge-funds-are-quietly-fueling-wild-swings-in-emerging-markets",
-          "tags": [
-            "global_broad",
-            "market"
-          ]
-        }
-      ]
-    },
-    "gold": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -191,6 +155,43 @@
       "topNegativeTitle": null,
       "topPositiveTitle": null,
       "items": []
+    },
+    "gold": {
+      "avgSentiment": -0.75,
+      "negativeCount": 2,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 2,
+      "isStale": false,
+      "topNegativeTitle": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
+      "topPositiveTitle": "Gold Falls Along With Stocks After Crypto-Driven Haven Rally",
+      "items": [
+        {
+          "title": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-03T22:25:57+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+          "tags": [
+            "gold",
+            "market"
+          ]
+        },
+        {
+          "title": "Gold Falls Along With Stocks After Crypto-Driven Haven Rally",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.5,
+          "publishedAt": "2026-12-03T23:49:51+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+          "tags": [
+            "gold",
+            "market"
+          ]
+        }
+      ]
     },
     "reit": {
       "avgSentiment": 0,
@@ -205,100 +206,175 @@
       "items": []
     },
     "dividend": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "macro_risk": {
-      "avgSentiment": 0.18,
-      "negativeCount": 1,
-      "positiveCount": 1,
       "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-      "topPositiveTitle": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+      "topNegativeTitle": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
+      "topPositiveTitle": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
       "items": [
         {
-          "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-          "source": "Bloomberg Economics",
+          "title": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T04:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
+          "tags": [
+            "commodity",
+            "dividend",
+            "market"
+          ]
+        }
+      ]
+    },
+    "macro_risk": {
+      "avgSentiment": -0.186,
+      "negativeCount": 2,
+      "positiveCount": 0,
+      "neutralCount": 3,
+      "sourceCount": 2,
+      "itemCount": 5,
+      "isStale": false,
+      "topNegativeTitle": "Copper Falls as Wider Market Selloff Ends Bright Start to Month",
+      "topPositiveTitle": "Gulf States Press Ahead With Megaprojects",
+      "items": [
+        {
+          "title": "Copper Falls as Wider Market Selloff Ends Bright Start to Month",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.6,
+          "publishedAt": "2026-12-04T03:38:41+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+          "tags": [
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "China’s National Team Bought Record ETFs in November, Says BI",
+          "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-03T07:51:32+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+          "publishedAt": "2026-12-04T03:12:30+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi",
+          "tags": [
+            "macro_risk",
+            "market",
+            "trust"
+          ]
+        },
+        {
+          "title": "Gulf States Press Ahead With Megaprojects",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T03:07:55+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/gulf-states-press-ahead-with-megaprojects-video",
           "tags": [
             "geopolitical",
             "macro_risk",
-            "market",
-            "rates"
+            "market"
           ]
         },
         {
-          "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+          "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.2,
-          "publishedAt": "2026-12-03T11:18:39+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T00:21:01+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
           "tags": [
             "macro_risk",
             "market",
-            "us_growth"
+            "us_broad"
           ]
         },
         {
-          "title": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-03T04:58:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
+          "title": "Romania Seeks to Tap Greek Experience to Narrow Budget Deficit",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T14:18:21+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/romania-seeks-to-tap-greek-experience-to-narrow-budget-deficit",
           "tags": [
             "macro_risk",
-            "market",
-            "us_growth"
+            "market"
           ]
         }
       ]
     },
     "fx": {
-      "avgSentiment": -0.415,
+      "avgSentiment": -0.068,
       "negativeCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 1,
+      "sourceCount": 2,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
-      "topPositiveTitle": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+      "topNegativeTitle": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
+      "topPositiveTitle": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
       "items": [
         {
-          "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+          "title": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -0.5,
-          "publishedAt": "2026-12-03T03:33:39+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-04T03:02:16+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/yen-risks-further-slide-as-payrolls-loom-after-us-japan-talks",
+          "tags": [
+            "fx",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Argentina Dusts Off Old Tool Kit to Stem Month-Long Drop in Peso",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-03T14:19:09+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso",
           "tags": [
             "fx",
             "market"
           ]
         },
         {
-          "title": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+          "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T22:00:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+          "tags": [
+            "fx",
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "Bessent, Katayama Discuss Markets in Call After Yen Decline",
+          "source": "Bloomberg Economics",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-03T15:12:13+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop",
+          "tags": [
+            "fx",
+            "market"
+          ]
+        },
+        {
+          "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-03T12:27:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/dangote-s-share-slump-pushes-ghana-to-top-africa-s-stock-markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-04T01:45:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
           "tags": [
             "fx",
             "market"
@@ -307,87 +383,136 @@
       ]
     },
     "rates": {
-      "avgSentiment": -0.415,
-      "negativeCount": 3,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "avgSentiment": -0.066,
+      "negativeCount": 2,
+      "positiveCount": 1,
+      "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
-      "topPositiveTitle": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
+      "topNegativeTitle": "Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes",
+      "topPositiveTitle": "Japanese Households Snap Up Government Bonds as Yields Rise",
       "items": [
         {
-          "title": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-03T10:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/toronto-home-sales-plunged-in-november-as-rate-hike-put-off-buyers",
-          "tags": [
-            "market",
-            "rates"
-          ]
-        },
-        {
-          "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+          "title": "Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-03T07:51:32+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+          "publishedAt": "2026-12-04T03:34:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank",
           "tags": [
-            "geopolitical",
-            "macro_risk",
             "market",
             "rates"
           ]
         },
         {
-          "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
-          "source": "Bloomberg Economics",
+          "title": "India Bond Traders Divided Over the Size of RBI’s Rate Hike",
+          "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-03T01:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+          "publishedAt": "2026-12-04T02:32:19+00:00",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/india-bond-traders-divided-over-the-size-of-rbi-s-rate-hike",
           "tags": [
             "market",
             "rates"
           ]
         },
         {
-          "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
+          "title": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-03T12:28:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
+          "publishedAt": "2026-12-04T04:07:18+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/ubs-s-zuercher-rate-hike-cycle-nearing-end-video",
           "tags": [
             "market",
             "rates",
-            "us_growth"
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T22:00:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+          "tags": [
+            "fx",
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "Japanese Households Snap Up Government Bonds as Yields Rise",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-03T21:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-households-snap-up-government-bonds-as-yields-rise",
+          "tags": [
+            "market",
+            "rates"
           ]
         }
       ]
     },
     "commodity": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
+      "avgSentiment": -0.083,
+      "negativeCount": 2,
+      "positiveCount": 1,
       "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 2,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
-      "topPositiveTitle": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 4",
+      "topPositiveTitle": "Beijing HyperStrong CEO on CATL Parnership",
       "items": [
         {
-          "title": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+          "title": "Latest Oil Market News and Analysis for Dec. 4",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T23:02:34+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Poland’s Glapinski Sees Fuel Cap as Key for Potential Rate Hikes",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-03T16:28:05+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/poland-s-glapinski-sees-fuel-cap-as-key-for-potential-rate-hikes",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-03T12:23:28+00:00",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/new-natural-gas-pipelines-will-become-the-key-test-for-us-permitting-bill",
+          "publishedAt": "2026-12-04T04:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
+          "tags": [
+            "commodity",
+            "dividend",
+            "market"
+          ]
+        },
+        {
+          "title": "Beijing HyperStrong CEO on CATL Parnership",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-04T00:41:20+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/beijing-hyperstrong-ceo-on-catl-parnership-video",
           "tags": [
             "commodity",
             "market"
@@ -396,28 +521,52 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": -0.33,
+      "avgSentiment": -0.11,
       "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 2,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-      "topPositiveTitle": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 4",
+      "topPositiveTitle": "Gulf States Press Ahead With Megaprojects",
       "items": [
         {
-          "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-          "source": "Bloomberg Economics",
+          "title": "Latest Oil Market News and Analysis for Dec. 4",
+          "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-03T07:51:32+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+          "publishedAt": "2026-12-03T23:02:34+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Gulf States Press Ahead With Megaprojects",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-04T03:07:55+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/gulf-states-press-ahead-with-megaprojects-video",
           "tags": [
             "geopolitical",
             "macro_risk",
-            "market",
-            "rates"
+            "market"
+          ]
+        },
+        {
+          "title": "Ukraine, IMF Near Deal to Unlock $1.7 Billion Loan Tranche This Week",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-03T14:14:05+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ukraine-and-imf-closing-in-on-deal-to-release-1-7-billion-loan",
+          "tags": [
+            "geopolitical",
+            "market"
           ]
         }
       ]
