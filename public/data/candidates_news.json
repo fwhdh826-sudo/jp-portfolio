@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-05T13:35:28.434856+09:00",
-  "sourceUpdatedAt": "2026-12-05T03:55:00+00:00",
+  "updatedAt": "2026-12-06T04:26:12.143208+09:00",
+  "sourceUpdatedAt": "2026-12-05T16:26:55+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,65 +17,36 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": -0.417,
-      "negativeCount": 2,
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 2,
-      "sourceCount": 2,
-      "itemCount": 4,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-      "topPositiveTitle": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "topNegativeTitle": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "topPositiveTitle": "Trump’s Defense Vision Meets a Divided Congress",
       "items": [
         {
-          "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+          "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-04T12:26:06+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-05T13:03:02+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
           "tags": [
             "jp_semiconductor",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-04T21:54:49+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-          "tags": [
-            "jp_semiconductor",
-            "macro_risk",
             "market",
             "us_growth"
           ]
         },
         {
-          "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+          "title": "Trump’s Defense Vision Meets a Divided Congress",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T00:13:10+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "How China’s 2027 Economic Plans May Be Shaped by Latest US Action",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T12:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action",
+          "publishedAt": "2026-12-05T13:15:27+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
           "tags": [
             "jp_semiconductor",
             "market"
@@ -84,15 +55,15 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": -0.247,
-      "negativeCount": 4,
-      "positiveCount": 1,
-      "neutralCount": 5,
-      "sourceCount": 2,
-      "itemCount": 10,
+      "avgSentiment": -1.0,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
-      "topPositiveTitle": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+      "topPositiveTitle": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
       "items": [
         {
           "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
@@ -106,172 +77,88 @@
             "market",
             "us_broad"
           ]
-        },
-        {
-          "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-04T12:26:06+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.71,
-          "publishedAt": "2026-12-03T22:25:57+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.43,
-          "publishedAt": "2026-12-04T18:03:45+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-          "tags": [
-            "macro_risk",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T00:13:10+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
         }
       ]
     },
     "us_growth": {
-      "avgSentiment": -0.525,
-      "negativeCount": 3,
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 4,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-      "topPositiveTitle": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "topNegativeTitle": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "topPositiveTitle": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
       "items": [
         {
-          "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+          "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-04T12:26:06+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-05T13:03:02+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
           "tags": [
             "jp_semiconductor",
             "market",
-            "us_broad",
             "us_growth"
           ]
         },
         {
-          "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-04T21:54:49+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-          "tags": [
-            "jp_semiconductor",
-            "macro_risk",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.43,
-          "publishedAt": "2026-12-04T18:03:45+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-          "tags": [
-            "macro_risk",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+          "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T00:13:10+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+          "publishedAt": "2026-12-05T16:00:06+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
           "tags": [
-            "jp_semiconductor",
             "market",
-            "us_broad",
             "us_growth"
           ]
         }
       ]
     },
     "global_broad": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "gold": {
-      "avgSentiment": 0.67,
+      "avgSentiment": 0.165,
       "negativeCount": 0,
       "positiveCount": 1,
-      "neutralCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-      "topPositiveTitle": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+      "topNegativeTitle": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
       "items": [
         {
-          "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+          "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T14:57:41+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+          "tags": [
+            "global_broad",
+            "market"
+          ]
+        },
+        {
+          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-03T23:49:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-05T09:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
           "tags": [
-            "fx",
-            "gold",
-            "market",
-            "us_broad"
+            "commodity",
+            "geopolitical",
+            "global_broad",
+            "macro_risk",
+            "market"
           ]
         }
       ]
     },
-    "reit": {
+    "gold": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -282,6 +169,31 @@
       "topNegativeTitle": null,
       "topPositiveTitle": null,
       "items": []
+    },
+    "reit": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+      "topPositiveTitle": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+      "items": [
+        {
+          "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T15:38:35+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+          "tags": [
+            "market",
+            "reit"
+          ]
+        }
+      ]
     },
     "dividend": {
       "avgSentiment": 0,
@@ -296,15 +208,15 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": -0.525,
-      "negativeCount": 3,
-      "positiveCount": 0,
+      "avgSentiment": -0.223,
+      "negativeCount": 1,
+      "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 3,
       "isStale": false,
       "topNegativeTitle": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
-      "topPositiveTitle": "Colombia’s Fiscal Rescue Bill Clears First Congress Vote",
+      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
       "items": [
         {
           "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
@@ -320,41 +232,29 @@
           ]
         },
         {
-          "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+          "title": "Former Ambassadors Weigh Trump’s Global Strategy",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-04T21:54:49+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-          "tags": [
-            "jp_semiconductor",
-            "macro_risk",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.43,
-          "publishedAt": "2026-12-04T18:03:45+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-          "tags": [
-            "macro_risk",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Colombia’s Fiscal Rescue Bill Clears First Congress Vote",
-          "source": "Bloomberg Economics",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T10:09:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-s-fiscal-rescue-bill-clears-first-congressional-vote",
+          "publishedAt": "2026-12-05T15:11:25+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
           "tags": [
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-05T09:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "global_broad",
             "macro_risk",
             "market"
           ]
@@ -362,132 +262,6 @@
       ]
     },
     "fx": {
-      "avgSentiment": 0.67,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-      "topPositiveTitle": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-      "items": [
-        {
-          "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-03T23:49:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-          "tags": [
-            "fx",
-            "gold",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
-    },
-    "rates": {
-      "avgSentiment": -0.2,
-      "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 2,
-      "sourceCount": 1,
-      "itemCount": 3,
-      "isStale": false,
-      "topNegativeTitle": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
-      "topPositiveTitle": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
-      "items": [
-        {
-          "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.6,
-          "publishedAt": "2026-12-04T13:30:01+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
-          "tags": [
-            "market",
-            "rates"
-          ]
-        },
-        {
-          "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T14:33:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says",
-          "tags": [
-            "market",
-            "rates"
-          ]
-        },
-        {
-          "title": "Economists See Fed Hiking Twice Over Coming Months: Survey",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T11:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
-          "tags": [
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        }
-      ]
-    },
-    "commodity": {
-      "avgSentiment": -0.223,
-      "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 2,
-      "sourceCount": 1,
-      "itemCount": 3,
-      "isStale": false,
-      "topNegativeTitle": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-      "topPositiveTitle": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
-      "items": [
-        {
-          "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-04T21:42:09+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T21:36:32+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T21:28:22+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        }
-      ]
-    },
-    "geopolitical": {
       "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -495,18 +269,147 @@
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Bank of Russia to Extend Relief on Corporate Loan Restructuring",
-      "topPositiveTitle": "Bank of Russia to Extend Relief on Corporate Loan Restructuring",
+      "topNegativeTitle": "How a $1 Trillion Fund Thinks About Investing for Generations",
+      "topPositiveTitle": "How a $1 Trillion Fund Thinks About Investing for Generations",
       "items": [
         {
-          "title": "Bank of Russia to Extend Relief on Corporate Loan Restructuring",
-          "source": "Bloomberg Economics",
+          "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-04T14:10:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bank-of-russia-to-extend-relief-on-corporate-loan-restructuring",
+          "publishedAt": "2026-12-05T15:03:56+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+          "tags": [
+            "fx",
+            "market"
+          ]
+        }
+      ]
+    },
+    "rates": {
+      "avgSentiment": 0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
+      "isStale": false,
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
+    },
+    "commodity": {
+      "avgSentiment": -0.068,
+      "negativeCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 3,
+      "sourceCount": 1,
+      "itemCount": 5,
+      "isStale": false,
+      "topNegativeTitle": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "items": [
+        {
+          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-05T08:22:43+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T10:59:54+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T10:35:45+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T06:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-05T09:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "global_broad",
+            "macro_risk",
+            "market"
+          ]
+        }
+      ]
+    },
+    "geopolitical": {
+      "avgSentiment": 0.165,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
+      "isStale": false,
+      "topNegativeTitle": "Former Ambassadors Weigh Trump’s Global Strategy",
+      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "items": [
+        {
+          "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T15:11:25+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
           "tags": [
             "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-05T09:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "global_broad",
+            "macro_risk",
             "market"
           ]
         }
