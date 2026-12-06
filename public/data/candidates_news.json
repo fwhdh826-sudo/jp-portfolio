@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-06T13:08:11.244563+09:00",
-  "sourceUpdatedAt": "2026-12-06T03:50:31+00:00",
+  "updatedAt": "2026-12-07T04:26:22.651776+09:00",
+  "sourceUpdatedAt": "2026-12-06T19:09:48+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,23 +17,23 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": -0.165,
+      "avgSentiment": 0.468,
       "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "positiveCount": 4,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "topPositiveTitle": "Trump’s Defense Vision Meets a Divided Congress",
+      "topNegativeTitle": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
+      "topPositiveTitle": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
       "items": [
         {
-          "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+          "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-05T13:03:02+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+          "publishedAt": "2026-12-06T16:43:45+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
           "tags": [
             "jp_semiconductor",
             "market",
@@ -41,30 +41,99 @@
           ]
         },
         {
-          "title": "Trump’s Defense Vision Meets a Divided Congress",
+          "title": "CIA Director Flags China Risks in Nvidia Scandal",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T13:15:27+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-06T13:24:40+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
           "tags": [
             "jp_semiconductor",
-            "market"
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "CIA Says It Flagged Nvidia Security Concerns",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-06T14:00:50+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_broad",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Congress Examines Gaps in Nvidia Chip Oversight",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-06T13:31:28+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-06T15:41:01+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
           ]
         }
       ]
     },
     "us_broad": {
       "avgSentiment": -0.165,
-      "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "negativeCount": 3,
+      "positiveCount": 1,
+      "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 2,
+      "itemCount": 6,
       "isStale": false,
-      "topNegativeTitle": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-      "topPositiveTitle": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+      "topNegativeTitle": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "topPositiveTitle": "CIA Says It Flagged Nvidia Security Concerns",
       "items": [
+        {
+          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-06T14:23:08+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+          "tags": [
+            "market",
+            "rates",
+            "us_broad",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T13:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
+          "tags": [
+            "fx",
+            "global_broad",
+            "market",
+            "us_broad"
+          ]
+        },
         {
           "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
           "source": "Bloomberg Economics",
@@ -72,6 +141,18 @@
           "sentimentScore": -0.33,
           "publishedAt": "2026-12-05T21:00:00+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+          "tags": [
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Wall Street Moves to 23-Hour Trading",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T15:49:15+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
           "tags": [
             "market",
             "us_broad"
@@ -92,23 +173,37 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": -0.165,
-      "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "avgSentiment": 0.223,
+      "negativeCount": 2,
+      "positiveCount": 4,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 6,
       "isStale": false,
-      "topNegativeTitle": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "topPositiveTitle": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+      "topNegativeTitle": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "topPositiveTitle": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
       "items": [
         {
-          "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-06T14:23:08+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+          "tags": [
+            "market",
+            "rates",
+            "us_broad",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-05T13:03:02+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+          "publishedAt": "2026-12-06T16:43:45+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
           "tags": [
             "jp_semiconductor",
             "market",
@@ -116,13 +211,41 @@
           ]
         },
         {
-          "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+          "title": "CIA Director Flags China Risks in Nvidia Scandal",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T20:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-06T13:24:40+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
           "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "CIA Says It Flagged Nvidia Security Concerns",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-06T14:00:50+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_broad",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Congress Examines Gaps in Nvidia Chip Oversight",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-06T13:31:28+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
+          "tags": [
+            "jp_semiconductor",
             "market",
             "us_growth"
           ]
@@ -130,46 +253,58 @@
       ]
     },
     "global_broad": {
-      "avgSentiment": 0.165,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 1,
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "topNegativeTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+      "topPositiveTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
       "items": [
         {
-          "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T14:57:41+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T13:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
           "tags": [
+            "fx",
             "global_broad",
-            "market"
-          ]
-        },
-        {
-          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-05T09:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "global_broad",
-            "macro_risk",
-            "market"
+            "market",
+            "us_broad"
           ]
         }
       ]
     },
     "gold": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Advent Calendars Have Become a Holiday Gold Mine",
+      "topPositiveTitle": "Advent Calendars Have Become a Holiday Gold Mine",
+      "items": [
+        {
+          "title": "Advent Calendars Have Become a Holiday Gold Mine",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T15:22:50+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
+          "tags": [
+            "gold",
+            "market"
+          ]
+        }
+      ]
+    },
+    "reit": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -180,31 +315,6 @@
       "topNegativeTitle": null,
       "topPositiveTitle": null,
       "items": []
-    },
-    "reit": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-      "topPositiveTitle": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-      "items": [
-        {
-          "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T15:38:35+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
-          "tags": [
-            "market",
-            "reit"
-          ]
-        }
-      ]
     },
     "dividend": {
       "avgSentiment": 0,
@@ -219,40 +329,36 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.165,
-      "negativeCount": 0,
-      "positiveCount": 1,
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
+      "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Former Ambassadors Weigh Trump’s Global Strategy",
-      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "topNegativeTitle": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+      "topPositiveTitle": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
       "items": [
         {
-          "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+          "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T15:11:25+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T09:50:53+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
           "tags": [
-            "geopolitical",
             "macro_risk",
             "market"
           ]
         },
         {
-          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+          "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-05T09:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T15:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
           "tags": [
-            "commodity",
-            "geopolitical",
-            "global_broad",
             "macro_risk",
             "market"
           ]
@@ -260,31 +366,72 @@
       ]
     },
     "fx": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "How a $1 Trillion Fund Thinks About Investing for Generations",
-      "topPositiveTitle": "How a $1 Trillion Fund Thinks About Investing for Generations",
+      "topNegativeTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+      "topPositiveTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
       "items": [
         {
-          "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T15:03:56+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T13:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
           "tags": [
             "fx",
-            "market"
+            "global_broad",
+            "market",
+            "us_broad"
           ]
         }
       ]
     },
     "rates": {
+      "avgSentiment": -0.835,
+      "negativeCount": 2,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "isStale": false,
+      "topNegativeTitle": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "topPositiveTitle": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "items": [
+        {
+          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-06T14:23:08+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+          "tags": [
+            "market",
+            "rates",
+            "us_broad",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-06T19:09:48+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        }
+      ]
+    },
+    "commodity": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -296,132 +443,38 @@
       "topPositiveTitle": null,
       "items": []
     },
-    "commodity": {
-      "avgSentiment": 0.066,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 4,
-      "sourceCount": 1,
-      "itemCount": 5,
-      "isStale": false,
-      "topNegativeTitle": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
-      "items": [
-        {
-          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-06T00:13:07+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "market"
-          ]
-        },
-        {
-          "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T20:22:24+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T10:59:54+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T10:35:45+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-05T09:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "global_broad",
-            "macro_risk",
-            "market"
-          ]
-        }
-      ]
-    },
     "geopolitical": {
-      "avgSentiment": 0.11,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 2,
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "topNegativeTitle": "Navy Chief Says China Is Watching US Iran Operations",
+      "topPositiveTitle": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
       "items": [
         {
-          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "title": "Navy Chief Says China Is Watching US Iran Operations",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-06T00:13:07+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T14:11:56+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
           "tags": [
-            "commodity",
             "geopolitical",
             "market"
           ]
         },
         {
-          "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+          "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T15:11:25+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+          "publishedAt": "2026-12-06T12:24:01+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
           "tags": [
             "geopolitical",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-05T09:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "global_broad",
-            "macro_risk",
             "market"
           ]
         }
