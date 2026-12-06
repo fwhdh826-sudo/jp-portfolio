@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-06T04:26:12.143208+09:00",
-  "sourceUpdatedAt": "2026-12-05T16:26:55+00:00",
+  "updatedAt": "2026-12-06T13:08:11.244563+09:00",
+  "sourceUpdatedAt": "2026-12-06T03:50:31+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -55,25 +55,36 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": -1.0,
+      "avgSentiment": -0.165,
       "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 1,
+      "sourceCount": 2,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
-      "topPositiveTitle": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+      "topNegativeTitle": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "topPositiveTitle": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
       "items": [
         {
-          "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-04T18:09:15+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-05T21:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
           "tags": [
-            "macro_risk",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T01:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+          "tags": [
             "market",
             "us_broad"
           ]
@@ -89,7 +100,7 @@
       "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "topPositiveTitle": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+      "topPositiveTitle": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
       "items": [
         {
           "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
@@ -105,12 +116,12 @@
           ]
         },
         {
-          "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+          "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T16:00:06+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+          "publishedAt": "2026-12-05T20:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
           "tags": [
             "market",
             "us_growth"
@@ -208,29 +219,16 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": -0.223,
-      "negativeCount": 1,
+      "avgSentiment": 0.165,
+      "negativeCount": 0,
       "positiveCount": 1,
       "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "sourceCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+      "topNegativeTitle": "Former Ambassadors Weigh Trump’s Global Strategy",
       "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
       "items": [
-        {
-          "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-04T18:09:15+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
-          "tags": [
-            "macro_risk",
-            "market",
-            "us_broad"
-          ]
-        },
         {
           "title": "Former Ambassadors Weigh Trump’s Global Strategy",
           "source": "Bloomberg Markets",
@@ -299,23 +297,36 @@
       "items": []
     },
     "commodity": {
-      "avgSentiment": -0.068,
-      "negativeCount": 1,
+      "avgSentiment": 0.066,
+      "negativeCount": 0,
       "positiveCount": 1,
-      "neutralCount": 3,
+      "neutralCount": 4,
       "sourceCount": 1,
       "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "topNegativeTitle": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
       "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
       "items": [
         {
-          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-05T08:22:43+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T00:13:07+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-05T20:22:24+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
           "tags": [
             "commodity",
             "market"
@@ -346,18 +357,6 @@
           ]
         },
         {
-          "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-05T06:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
           "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
@@ -375,16 +374,29 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.165,
+      "avgSentiment": 0.11,
       "negativeCount": 0,
       "positiveCount": 1,
-      "neutralCount": 1,
+      "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Former Ambassadors Weigh Trump’s Global Strategy",
+      "topNegativeTitle": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
       "topPositiveTitle": "Investors Ditched Bullish European Stocks Call and Got Burned",
       "items": [
+        {
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T00:13:07+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
         {
           "title": "Former Ambassadors Weigh Trump’s Global Strategy",
           "source": "Bloomberg Markets",
