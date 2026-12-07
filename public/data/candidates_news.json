@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-07T04:26:22.651776+09:00",
-  "sourceUpdatedAt": "2026-12-06T19:09:48+00:00",
+  "updatedAt": "2026-12-07T11:50:05.622427+09:00",
+  "sourceUpdatedAt": "2026-12-07T02:38:01+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,16 +17,44 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": 0.468,
-      "negativeCount": 1,
-      "positiveCount": 4,
+      "avgSentiment": -0.134,
+      "negativeCount": 3,
+      "positiveCount": 2,
       "neutralCount": 0,
       "sourceCount": 1,
       "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
+      "topNegativeTitle": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
       "topPositiveTitle": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
       "items": [
+        {
+          "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-06T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+          "tags": [
+            "jp_semiconductor",
+            "macro_risk",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-07T01:31:08+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+          "tags": [
+            "geopolitical",
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        },
         {
           "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
           "source": "Bloomberg Markets",
@@ -41,42 +69,16 @@
           ]
         },
         {
-          "title": "CIA Director Flags China Risks in Nvidia Scandal",
+          "title": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-06T13:24:40+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "CIA Says It Flagged Nvidia Security Concerns",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-06T14:00:50+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
+          "publishedAt": "2026-12-06T22:12:43+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
           "tags": [
             "jp_semiconductor",
             "market",
             "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Congress Examines Gaps in Nvidia Chip Oversight",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-06T13:31:28+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
             "us_growth"
           ]
         },
@@ -96,40 +98,52 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": -0.165,
-      "negativeCount": 3,
+      "avgSentiment": -0.208,
+      "negativeCount": 4,
       "positiveCount": 1,
-      "neutralCount": 2,
+      "neutralCount": 3,
       "sourceCount": 2,
-      "itemCount": 6,
+      "itemCount": 8,
       "isStale": false,
-      "topNegativeTitle": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "topPositiveTitle": "CIA Says It Flagged Nvidia Security Concerns",
+      "topNegativeTitle": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "topPositiveTitle": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
       "items": [
         {
-          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -1.0,
-          "publishedAt": "2026-12-06T14:23:08+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+          "publishedAt": "2026-12-06T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
           "tags": [
+            "jp_semiconductor",
+            "macro_risk",
             "market",
-            "rates",
-            "us_broad",
-            "us_growth"
+            "us_broad"
           ]
         },
         {
-          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+          "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-06T13:30:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
+          "publishedAt": "2026-12-07T00:40:00+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
           "tags": [
-            "fx",
-            "global_broad",
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T23:32:20+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+          "tags": [
+            "gold",
             "market",
             "us_broad"
           ]
@@ -147,24 +161,12 @@
           ]
         },
         {
-          "title": "Wall Street Moves to 23-Hour Trading",
+          "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-06T15:49:15+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-06T01:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+          "publishedAt": "2026-12-06T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
           "tags": [
             "market",
             "us_broad"
@@ -173,27 +175,27 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.223,
+      "avgSentiment": 0.082,
       "negativeCount": 2,
-      "positiveCount": 4,
+      "positiveCount": 2,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 6,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "topNegativeTitle": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
       "topPositiveTitle": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
       "items": [
         {
-          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-06T14:23:08+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-07T01:31:08+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
           "tags": [
+            "geopolitical",
+            "jp_semiconductor",
             "market",
-            "rates",
-            "us_broad",
             "us_growth"
           ]
         },
@@ -211,25 +213,12 @@
           ]
         },
         {
-          "title": "CIA Director Flags China Risks in Nvidia Scandal",
+          "title": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-06T13:24:40+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "CIA Says It Flagged Nvidia Security Concerns",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-06T14:00:50+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
+          "publishedAt": "2026-12-06T22:12:43+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
           "tags": [
             "jp_semiconductor",
             "market",
@@ -238,12 +227,12 @@
           ]
         },
         {
-          "title": "Congress Examines Gaps in Nvidia Chip Oversight",
+          "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-06T13:31:28+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-06T15:41:01+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
           "tags": [
             "jp_semiconductor",
             "market",
@@ -253,43 +242,41 @@
       ]
     },
     "global_broad": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
+      "avgSentiment": 0,
+      "negativeCount": 0,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-      "topPositiveTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-      "items": [
-        {
-          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-06T13:30:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
-          "tags": [
-            "fx",
-            "global_broad",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "gold": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Advent Calendars Have Become a Holiday Gold Mine",
+      "topNegativeTitle": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
       "topPositiveTitle": "Advent Calendars Have Become a Holiday Gold Mine",
       "items": [
+        {
+          "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T23:32:20+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+          "tags": [
+            "gold",
+            "market",
+            "us_broad"
+          ]
+        },
         {
           "title": "Advent Calendars Have Become a Holiday Gold Mine",
           "source": "Bloomberg Markets",
@@ -329,94 +316,80 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": -0.165,
-      "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 2,
-      "isStale": false,
-      "topNegativeTitle": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
-      "topPositiveTitle": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-      "items": [
-        {
-          "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-06T09:50:53+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-06T15:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
-        }
-      ]
-    },
-    "fx": {
-      "avgSentiment": -0.33,
+      "avgSentiment": -1.0,
       "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 0,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-      "topPositiveTitle": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+      "topNegativeTitle": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "topPositiveTitle": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
       "items": [
         {
-          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+          "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-06T13:30:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-06T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
           "tags": [
-            "fx",
-            "global_broad",
+            "jp_semiconductor",
+            "macro_risk",
             "market",
             "us_broad"
           ]
         }
       ]
     },
-    "rates": {
-      "avgSentiment": -0.835,
-      "negativeCount": 2,
+    "fx": {
+      "avgSentiment": -0.065,
+      "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 2,
+      "neutralCount": 1,
+      "sourceCount": 1,
       "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "topPositiveTitle": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "topNegativeTitle": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+      "topPositiveTitle": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
       "items": [
         {
-          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-06T14:23:08+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-06T23:02:29+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
           "tags": [
-            "market",
-            "rates",
-            "us_broad",
-            "us_growth"
+            "fx",
+            "market"
           ]
         },
+        {
+          "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.2,
+          "publishedAt": "2026-12-06T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
+          "tags": [
+            "fx",
+            "market"
+          ]
+        }
+      ]
+    },
+    "rates": {
+      "avgSentiment": 0.0,
+      "negativeCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 1,
+      "sourceCount": 2,
+      "itemCount": 5,
+      "isStale": false,
+      "topNegativeTitle": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "topPositiveTitle": "UK Salaries Rise at Slowest Pace in Six Months, Recruiters Say",
+      "items": [
         {
           "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
           "source": "Bloomberg Economics",
@@ -428,54 +401,107 @@
             "market",
             "rates"
           ]
+        },
+        {
+          "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-07T00:40:00+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
+          "tags": [
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-06T19:53:07+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+          "tags": [
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-07T02:38:01+00:00",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/india-private-banks-narrow-gap-with-state-lenders-as-rates-rise",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "UK Salaries Rise at Slowest Pace in Six Months, Recruiters Say",
+          "source": "Bloomberg Economics",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-07T00:01:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-salaries-rise-at-slowest-pace-in-six-months-recruiters-say",
+          "tags": [
+            "market",
+            "rates"
+          ]
         }
       ]
     },
     "commodity": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "geopolitical": {
-      "avgSentiment": -0.165,
-      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Navy Chief Says China Is Watching US Iran Operations",
-      "topPositiveTitle": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 7",
+      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 7",
       "items": [
         {
-          "title": "Navy Chief Says China Is Watching US Iran Operations",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-06T14:11:56+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-          "tags": [
-            "geopolitical",
-            "market"
-          ]
-        },
-        {
-          "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+          "title": "Latest Oil Market News and Analysis for Dec. 7",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-06T12:24:01+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+          "publishedAt": "2026-12-06T23:03:02+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        }
+      ]
+    },
+    "geopolitical": {
+      "avgSentiment": -0.67,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "topPositiveTitle": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "items": [
+        {
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-07T01:31:08+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
           "tags": [
             "geopolitical",
-            "market"
+            "jp_semiconductor",
+            "market",
+            "us_growth"
           ]
         }
       ]
