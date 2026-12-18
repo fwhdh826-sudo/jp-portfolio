@@ -1,20 +1,58 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-18T02:16:35.982295+09:00",
-  "sourceUpdatedAt": "2026-12-17T17:04:23+00:00",
+  "updatedAt": "2026-12-18T09:58:09.644122+09:00",
+  "sourceUpdatedAt": "2026-12-18T00:37:51+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": 1.0,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 0,
+      "avgSentiment": 0.083,
+      "negativeCount": 1,
+      "positiveCount": 2,
+      "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "topNegativeTitle": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
       "topPositiveTitle": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
       "items": [
+        {
+          "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-17T23:47:15+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+          "tags": [
+            "jp_broad",
+            "market",
+            "rates",
+            "reit"
+          ]
+        },
+        {
+          "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-17T23:04:06+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+          "tags": [
+            "jp_broad",
+            "market"
+          ]
+        },
+        {
+          "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-17T23:33:05+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+          "tags": [
+            "jp_broad",
+            "market"
+          ]
+        },
         {
           "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
           "source": "Bloomberg Markets",
@@ -31,16 +69,28 @@
       ]
     },
     "jp_semiconductor": {
-      "avgSentiment": 1.0,
+      "avgSentiment": 0.835,
       "negativeCount": 0,
-      "positiveCount": 1,
+      "positiveCount": 2,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 2,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
+      "topNegativeTitle": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
       "topPositiveTitle": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
       "items": [
+        {
+          "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-18T00:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+          "tags": [
+            "jp_semiconductor",
+            "market"
+          ]
+        },
         {
           "title": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
           "source": "Bloomberg Economics",
@@ -57,15 +107,15 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": 0.068,
-      "negativeCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 2,
-      "sourceCount": 2,
-      "itemCount": 5,
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
-      "topPositiveTitle": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+      "topPositiveTitle": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
       "items": [
         {
           "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
@@ -81,19 +131,6 @@
           ]
         },
         {
-          "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-17T05:53:45+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
-          "tags": [
-            "commodity",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
           "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
           "source": "Bloomberg Economics",
           "sentiment": "neutral",
@@ -104,51 +141,27 @@
             "market",
             "us_broad"
           ]
-        },
-        {
-          "title": "Buyout Bankers Limp Toward 2027 With LBO Forecasts Fading",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-17T10:10:44+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-16T22:13:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
         }
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.333,
-      "negativeCount": 1,
+      "avgSentiment": 0.667,
+      "negativeCount": 0,
       "positiveCount": 2,
-      "neutralCount": 0,
+      "neutralCount": 1,
       "sourceCount": 2,
       "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
+      "topNegativeTitle": "Asian Stocks Gain on AI Trade Bounce, Bonds Drop: Markets Wrap",
       "topPositiveTitle": "US Import Prices Rise on Record Jump in Capital Goods Costs",
       "items": [
         {
-          "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
+          "title": "Asian Stocks Gain on AI Trade Bounce, Bonds Drop: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-17T13:05:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-17T22:19:55+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
           "tags": [
             "market",
             "us_growth"
@@ -194,28 +207,70 @@
       "items": []
     },
     "gold": {
-      "avgSentiment": 0,
+      "avgSentiment": 1.0,
       "negativeCount": 0,
-      "positiveCount": 0,
+      "positiveCount": 2,
       "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "sourceCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
+      "topNegativeTitle": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "topPositiveTitle": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "items": [
+        {
+          "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-18T00:00:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+          "tags": [
+            "fx",
+            "gold",
+            "market"
+          ]
+        },
+        {
+          "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-16T23:54:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+          "tags": [
+            "fx",
+            "gold",
+            "market"
+          ]
+        }
+      ]
     },
     "reit": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
+      "avgSentiment": -1.0,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
+      "topNegativeTitle": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+      "topPositiveTitle": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+      "items": [
+        {
+          "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-17T23:47:15+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+          "tags": [
+            "jp_broad",
+            "market",
+            "rates",
+            "reit"
+          ]
+        }
+      ]
     },
     "dividend": {
       "avgSentiment": 0,
@@ -230,15 +285,15 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": -0.055,
+      "avgSentiment": -0.11,
       "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 5,
-      "sourceCount": 3,
-      "itemCount": 6,
+      "neutralCount": 2,
+      "sourceCount": 1,
+      "itemCount": 3,
       "isStale": false,
       "topNegativeTitle": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
-      "topPositiveTitle": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
+      "topPositiveTitle": "Britain Prepares for a More Frugal Christmas This Year",
       "items": [
         {
           "title": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
@@ -255,13 +310,14 @@
           ]
         },
         {
-          "title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
-          "source": "Bloomberg Markets",
+          "title": "Britain Prepares for a More Frugal Christmas This Year",
+          "source": "Bloomberg Economics",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-17T16:40:58+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
+          "publishedAt": "2026-12-18T00:01:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/britain-prepares-for-a-more-frugal-christmas-this-year",
           "tags": [
+            "geopolitical",
             "macro_risk",
             "market"
           ]
@@ -278,55 +334,55 @@
             "macro_risk",
             "market"
           ]
-        },
-        {
-          "title": "The latest on Trump tariff refunds",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-17T12:00:01+00:00",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-latest-on-trump-tariff-refunds",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Norway Keeps Rate Steady and Signals Hiking Bias",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-17T09:10:34+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/norway-keeps-interest-rate-steady-with-bias-toward-eventual-hike",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
         }
       ]
     },
     "fx": {
-      "avgSentiment": 0.335,
-      "negativeCount": 1,
-      "positiveCount": 1,
+      "avgSentiment": 0.866,
+      "negativeCount": 0,
+      "positiveCount": 5,
       "neutralCount": 0,
-      "sourceCount": 2,
-      "itemCount": 2,
+      "sourceCount": 1,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Mexico Set to Hold Rates, Leaving Peso to Struggle for Lifeline",
-      "topPositiveTitle": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "topNegativeTitle": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+      "topPositiveTitle": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
       "items": [
         {
-          "title": "Mexico Set to Hold Rates, Leaving Peso to Struggle for Lifeline",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-17T10:50:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/mexico-set-to-hold-rates-leaving-peso-to-struggle-for-lifeline",
+          "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-18T00:09:03+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
           "tags": [
             "fx",
-            "market",
-            "rates"
+            "market"
+          ]
+        },
+        {
+          "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-18T00:00:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+          "tags": [
+            "fx",
+            "gold",
+            "market"
+          ]
+        },
+        {
+          "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-17T22:10:54+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
+          "tags": [
+            "fx",
+            "market"
           ]
         },
         {
@@ -341,20 +397,47 @@
             "jp_broad",
             "market"
           ]
+        },
+        {
+          "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-16T23:54:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+          "tags": [
+            "fx",
+            "gold",
+            "market"
+          ]
         }
       ]
     },
     "rates": {
-      "avgSentiment": -0.233,
-      "negativeCount": 7,
-      "positiveCount": 2,
+      "avgSentiment": -0.375,
+      "negativeCount": 6,
+      "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 2,
-      "itemCount": 10,
+      "itemCount": 8,
       "isStale": false,
-      "topNegativeTitle": "US Pending Home Sales Fall to Fresh Record Low on High Rates",
-      "topPositiveTitle": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
+      "topNegativeTitle": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+      "topPositiveTitle": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
       "items": [
+        {
+          "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-17T23:47:15+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+          "tags": [
+            "jp_broad",
+            "market",
+            "rates",
+            "reit"
+          ]
+        },
         {
           "title": "US Pending Home Sales Fall to Fresh Record Low on High Rates",
           "source": "Bloomberg Economics",
@@ -392,18 +475,6 @@
           ]
         },
         {
-          "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-17T15:23:36+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video",
-          "tags": [
-            "market",
-            "rates"
-          ]
-        },
-        {
           "title": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
@@ -420,48 +491,47 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.113,
+      "avgSentiment": 0.0,
       "negativeCount": 1,
       "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
-      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 17",
+      "topNegativeTitle": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 18",
       "items": [
         {
-          "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
+          "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-17T05:53:45+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
-          "tags": [
-            "commodity",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-17T16:42:49+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
+          "publishedAt": "2026-12-18T00:00:59+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
           "tags": [
             "commodity",
             "market"
           ]
         },
         {
-          "title": "Latest Oil Market News and Analysis for Dec. 17",
+          "title": "Oil Pipeline Companies Push to Overhaul Contracting Rules",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-16T23:36:41+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 18",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-16T23:01:30+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-17T23:01:58+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
           "tags": [
             "commodity",
             "market"
@@ -470,28 +540,16 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": -0.25,
-      "negativeCount": 2,
+      "avgSentiment": -0.11,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 2,
-      "sourceCount": 2,
-      "itemCount": 4,
+      "sourceCount": 1,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-      "topPositiveTitle": "ECB Officials Weigh Further Tightening on Sticky Inflation",
+      "topNegativeTitle": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
+      "topPositiveTitle": "Britain Prepares for a More Frugal Christmas This Year",
       "items": [
-        {
-          "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-17T14:18:24+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
-          "tags": [
-            "geopolitical",
-            "market"
-          ]
-        },
         {
           "title": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
           "source": "Bloomberg Economics",
@@ -507,6 +565,19 @@
           ]
         },
         {
+          "title": "Britain Prepares for a More Frugal Christmas This Year",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-18T00:01:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/britain-prepares-for-a-more-frugal-christmas-this-year",
+          "tags": [
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
           "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
           "source": "Bloomberg Economics",
           "sentiment": "neutral",
@@ -516,18 +587,6 @@
           "tags": [
             "geopolitical",
             "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Ukraine Central Bank Faces Growing Exodus After Governor Quits",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-17T13:00:36+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
-          "tags": [
-            "geopolitical",
             "market"
           ]
         }
