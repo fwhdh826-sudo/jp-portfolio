@@ -1,19 +1,19 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-18T09:58:09.644122+09:00",
-  "sourceUpdatedAt": "2026-12-18T00:37:51+00:00",
+  "updatedAt": "2026-12-18T11:33:51.586089+09:00",
+  "sourceUpdatedAt": "2026-12-18T02:30:02+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": 0.083,
-      "negativeCount": 1,
-      "positiveCount": 2,
+      "avgSentiment": 0.167,
+      "negativeCount": 2,
+      "positiveCount": 3,
       "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 4,
+      "sourceCount": 2,
+      "itemCount": 6,
       "isStale": false,
       "topNegativeTitle": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
-      "topPositiveTitle": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "topPositiveTitle": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
       "items": [
         {
           "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
@@ -27,6 +27,18 @@
             "market",
             "rates",
             "reit"
+          ]
+        },
+        {
+          "title": "BOJ Live News: Japan Set for Most Interest Rate Hikes Since 1989",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-18T02:17:19+00:00",
+          "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
+          "tags": [
+            "jp_broad",
+            "market"
           ]
         },
         {
@@ -54,30 +66,31 @@
           ]
         },
         {
-          "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+          "title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 1.0,
-          "publishedAt": "2026-12-17T13:13:48+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+          "publishedAt": "2026-12-17T22:19:55+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
           "tags": [
             "fx",
             "jp_broad",
-            "market"
+            "market",
+            "us_growth"
           ]
         }
       ]
     },
     "jp_semiconductor": {
-      "avgSentiment": 0.835,
+      "avgSentiment": 0.67,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 1,
       "neutralCount": 0,
-      "sourceCount": 2,
-      "itemCount": 2,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
-      "topPositiveTitle": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
+      "topPositiveTitle": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
       "items": [
         {
           "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
@@ -89,19 +102,6 @@
           "tags": [
             "jp_semiconductor",
             "market"
-          ]
-        },
-        {
-          "title": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-17T12:37:50+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
           ]
         }
       ]
@@ -145,24 +145,26 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.667,
+      "avgSentiment": 1.0,
       "negativeCount": 0,
       "positiveCount": 2,
-      "neutralCount": 1,
+      "neutralCount": 0,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Asian Stocks Gain on AI Trade Bounce, Bonds Drop: Markets Wrap",
-      "topPositiveTitle": "US Import Prices Rise on Record Jump in Capital Goods Costs",
+      "topNegativeTitle": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
+      "topPositiveTitle": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
       "items": [
         {
-          "title": "Asian Stocks Gain on AI Trade Bounce, Bonds Drop: Markets Wrap",
+          "title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
           "publishedAt": "2026-12-17T22:19:55+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
           "tags": [
+            "fx",
+            "jp_broad",
             "market",
             "us_growth"
           ]
@@ -175,19 +177,6 @@
           "publishedAt": "2026-12-17T15:13:09+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-import-prices-rise-on-record-increase-in-capital-goods-costs",
           "tags": [
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-17T12:37:50+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video",
-          "tags": [
-            "jp_semiconductor",
             "market",
             "us_growth"
           ]
@@ -209,10 +198,10 @@
     "gold": {
       "avgSentiment": 1.0,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 1,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
       "topPositiveTitle": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
@@ -224,19 +213,6 @@
           "sentimentScore": 1.0,
           "publishedAt": "2026-12-18T00:00:50+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
-          "tags": [
-            "fx",
-            "gold",
-            "market"
-          ]
-        },
-        {
-          "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-16T23:54:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
           "tags": [
             "fx",
             "gold",
@@ -338,12 +314,12 @@
       ]
     },
     "fx": {
-      "avgSentiment": 0.866,
+      "avgSentiment": 0.833,
       "negativeCount": 0,
-      "positiveCount": 5,
+      "positiveCount": 4,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 5,
+      "itemCount": 4,
       "isStale": false,
       "topNegativeTitle": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
       "topPositiveTitle": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
@@ -374,15 +350,17 @@
           ]
         },
         {
-          "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
+          "title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 1.0,
-          "publishedAt": "2026-12-17T22:10:54+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
+          "publishedAt": "2026-12-17T22:19:55+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
           "tags": [
             "fx",
-            "market"
+            "jp_broad",
+            "market",
+            "us_growth"
           ]
         },
         {
@@ -395,19 +373,6 @@
           "tags": [
             "fx",
             "jp_broad",
-            "market"
-          ]
-        },
-        {
-          "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-16T23:54:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-          "tags": [
-            "fx",
-            "gold",
             "market"
           ]
         }
@@ -494,9 +459,9 @@
       "avgSentiment": 0.0,
       "negativeCount": 1,
       "positiveCount": 1,
-      "neutralCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
       "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 18",
@@ -508,18 +473,6 @@
           "sentimentScore": -0.33,
           "publishedAt": "2026-12-18T00:00:59+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "Oil Pipeline Companies Push to Overhaul Contracting Rules",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-16T23:36:41+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
           "tags": [
             "commodity",
             "market"

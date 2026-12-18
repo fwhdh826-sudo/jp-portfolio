@@ -1,17 +1,27 @@
 {
-  "fetched_at": "2026-12-17T17:16:16Z",
+  "fetched_at": "2026-12-18T02:33:29Z",
   "source": "yfinance_hybrid",
-  "vix": 20.81,
-  "nikkei_5d_return": -0.022271,
-  "nikkei_60ma": 62605.7,
-  "nikkei_200ma": 62595.2,
-  "sp500_dd_30d": -0.060026,
-  "usdjpy": 161.61,
+  "vix": 20.38,
+  "nikkei_5d_return": 0.047698,
+  "nikkei_60ma": 62472.7,
+  "nikkei_200ma": 62624.9,
+  "sp500_dd_30d": -0.055487,
+  "usdjpy": 161.19,
   "risk_level": "medium",
   "signals": [
     {
+      "tag": "デスクロス",
+      "strength": "moderate",
+      "direction": "negative"
+    },
+    {
       "tag": "円安",
       "strength": "strong",
+      "direction": "positive"
+    },
+    {
+      "tag": "短期急騰",
+      "strength": "moderate",
       "direction": "positive"
     },
     {
@@ -21,15 +31,19 @@
     }
   ],
   "narrative": {
-    "headline": "リスクレベル: 中程度リスク — VIX 20.8 / USD/JPY 161.6円",
+    "headline": "リスクレベル: 中程度リスク — VIX 20.4 / USD/JPY 161.2円",
     "body_lines": [
-      "VIX 20.8 / 日経5日 -2.2% / USD/JPY 161.6",
+      "VIX 20.4 / 日経5日 +4.8% / USD/JPY 161.2",
       "リスクレベル: 中程度リスク",
+      "↓ デスクロス（moderate）",
       "↑ 円安（strong）",
+      "↑ 短期急騰（moderate）",
       "↓ 調整局面（weak）"
     ],
     "keywords_summary": [
+      "デスクロス",
       "円安",
+      "短期急騰",
       "調整局面"
     ],
     "sentiment_label": "neutral",
