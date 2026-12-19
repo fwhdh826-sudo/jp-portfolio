@@ -3,11 +3,11 @@
     "schemaVersion": "regime-state-1",
     "kind": "live_regime_state",
     "not_for_trading": false,
-    "generatedAt": "2026-12-18T16:52:10.090946+00:00",
+    "generatedAt": "2026-12-19T02:25:53.896582+00:00",
     "source": "public/data/market_intel.json"
   },
   "regime_state": {
-    "timestamp": "2026-12-18T16:52:10.110892+00:00",
+    "timestamp": "2026-12-19T02:25:53.912347+00:00",
     "current_regime": "uncertain",
     "consensus": 1.0,
     "raw_consensus": 1.0,
@@ -18,7 +18,7 @@
       "rule_based": "uncertain",
       "hmm": [
         "uncertain",
-        0.9890337386422839
+        0.9841505097604117
       ],
       "llm": {
         "regime": "uncertain",
@@ -54,13 +54,13 @@
     "hmm_is_surrogate": true,
     "llm_is_stub": true,
     "market_data_snapshot": {
-      "vix": 18.03,
+      "vix": 17.39,
       "nikkei_5d_return": -0.000804,
       "nikkei_60ma": 62536.4,
       "nikkei_200ma": 62609.9,
-      "sp500_dd_30d": -0.040362
+      "sp500_dd_30d": -0.041742
     },
-    "run_date": "2026-12-18",
+    "run_date": "2026-12-19",
     "regime_changed_at": null,
     "previous_regime": null,
     "duration_hours": null
