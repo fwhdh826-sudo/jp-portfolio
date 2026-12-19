@@ -1,20 +1,34 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-19T11:25:53.825408+09:00",
-  "sourceUpdatedAt": "2026-12-19T01:42:53+00:00",
+  "updatedAt": "2026-12-20T00:58:37.105376+09:00",
+  "sourceUpdatedAt": "2026-12-19T15:04:35+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": -0.043,
-      "negativeCount": 1,
+      "avgSentiment": -0.33,
+      "negativeCount": 2,
       "positiveCount": 0,
-      "neutralCount": 2,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-      "topPositiveTitle": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
+      "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+      "topPositiveTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
       "items": [
+        {
+          "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-19T10:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+          "tags": [
+            "jp_broad",
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
         {
           "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
           "source": "Bloomberg Economics",
@@ -29,81 +43,43 @@
             "market",
             "us_broad"
           ]
-        },
-        {
-          "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T02:53:27+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
-          "tags": [
-            "jp_broad",
-            "market"
-          ]
-        },
-        {
-          "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.2,
-          "publishedAt": "2026-12-18T13:01:10+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
-          "tags": [
-            "fx",
-            "jp_broad",
-            "market",
-            "us_broad"
-          ]
         }
       ]
     },
     "jp_semiconductor": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
-      "topPositiveTitle": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
-      "items": [
-        {
-          "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T10:52:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "us_broad": {
-      "avgSentiment": 0.029,
+      "avgSentiment": -0.247,
       "negativeCount": 3,
-      "positiveCount": 2,
-      "neutralCount": 2,
+      "positiveCount": 0,
+      "neutralCount": 1,
       "sourceCount": 2,
-      "itemCount": 7,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
-      "topPositiveTitle": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+      "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+      "topPositiveTitle": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
       "items": [
         {
-          "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+          "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-18T12:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-19T10:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
           "tags": [
+            "jp_broad",
             "market",
+            "rates",
             "us_broad"
           ]
         },
@@ -135,79 +111,41 @@
           ]
         },
         {
-          "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T00:12:55+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.2,
-          "publishedAt": "2026-12-18T13:01:10+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
-          "tags": [
-            "fx",
-            "jp_broad",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
-    },
-    "us_growth": {
-      "avgSentiment": 0.443,
-      "negativeCount": 0,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "isStale": false,
-      "topNegativeTitle": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
-      "topPositiveTitle": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
-      "items": [
-        {
-          "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T10:52:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-17T22:19:55+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+          "publishedAt": "2026-12-19T14:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
           "tags": [
             "market",
             "us_broad",
             "us_growth"
           ]
-        },
+        }
+      ]
+    },
+    "us_growth": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "topPositiveTitle": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "items": [
         {
-          "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
+          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-18T13:04:10+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-19T14:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
           "tags": [
             "market",
+            "us_broad",
             "us_growth"
           ]
         }
@@ -266,6 +204,18 @@
       "items": []
     },
     "dividend": {
+      "avgSentiment": 0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
+      "isStale": false,
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
+    },
+    "macro_risk": {
       "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -273,54 +223,18 @@
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
-      "topPositiveTitle": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
+      "topNegativeTitle": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+      "topPositiveTitle": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
       "items": [
         {
-          "title": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T10:52:59+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-on-track-to-meet-asset-sales-dividend-goal-official-says",
-          "tags": [
-            "dividend",
-            "market"
-          ]
-        }
-      ]
-    },
-    "macro_risk": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 2,
-      "sourceCount": 1,
-      "itemCount": 2,
-      "isStale": false,
-      "topNegativeTitle": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-      "topPositiveTitle": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-      "items": [
-        {
-          "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
+          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T22:37:50+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
+          "publishedAt": "2026-12-19T10:57:43+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
           "tags": [
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Goldman’s Chief Economist on Navigating Volatility",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T21:29:36+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
-          "tags": [
+            "geopolitical",
             "macro_risk",
             "market"
           ]
@@ -328,15 +242,15 @@
       ]
     },
     "fx": {
-      "avgSentiment": -0.043,
+      "avgSentiment": -0.33,
       "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 2,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-      "topPositiveTitle": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
+      "topPositiveTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
       "items": [
         {
           "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
@@ -352,90 +266,41 @@
             "market",
             "us_broad"
           ]
-        },
-        {
-          "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T22:01:08+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-          "tags": [
-            "fx",
-            "market"
-          ]
-        },
-        {
-          "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.2,
-          "publishedAt": "2026-12-18T13:01:10+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
-          "tags": [
-            "fx",
-            "jp_broad",
-            "market",
-            "us_broad"
-          ]
         }
       ]
     },
     "rates": {
-      "avgSentiment": 0.068,
-      "negativeCount": 2,
-      "positiveCount": 2,
+      "avgSentiment": 0.113,
+      "negativeCount": 1,
+      "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 5,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
+      "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
       "topPositiveTitle": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
       "items": [
         {
-          "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
+          "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T12:05:16+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/pound-faces-tough-2027-as-traders-bet-on-lower-uk-interest-rates",
+          "publishedAt": "2026-12-19T10:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
           "tags": [
+            "jp_broad",
             "market",
-            "rates"
+            "rates",
+            "us_broad"
           ]
         },
         {
-          "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T10:38:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
-          "tags": [
-            "geopolitical",
-            "market",
-            "rates"
-          ]
-        },
-        {
-          "title": "ECB’s Moulin Says Rates Are Still Very Moderate Despite Hike",
+          "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
           "source": "Bloomberg Economics",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T07:15:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-moulin-says-rates-are-still-very-moderate-despite-hike",
-          "tags": [
-            "market",
-            "rates"
-          ]
-        },
-        {
-          "title": "The BOE’s Next Move Hangs on Whether Inflation Hits Home",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-17T17:04:23+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
+          "publishedAt": "2026-12-18T12:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
           "tags": [
             "market",
             "rates"
@@ -456,23 +321,47 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0.443,
       "negativeCount": 0,
-      "positiveCount": 0,
+      "positiveCount": 2,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
-      "topPositiveTitle": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
+      "topNegativeTitle": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "topPositiveTitle": "China’s November Power Use Rises at Second Half’s Fastest Pace",
       "items": [
         {
-          "title": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
-          "source": "Bloomberg Economics",
+          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T11:05:23+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-spain-sees-inflation-easing-sharply-next-year-on-energy",
+          "publishedAt": "2026-12-19T14:56:56+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "How Struggling Cities Become Investable Again",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-19T15:04:35+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
+        {
+          "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-19T07:40:51+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
           "tags": [
             "commodity",
             "market"
@@ -481,38 +370,38 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": -0.165,
-      "negativeCount": 1,
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
+      "neutralCount": 2,
       "sourceCount": 1,
       "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
-      "topPositiveTitle": "Putin’s Central Banker Says Too Early to Discuss New Term",
+      "topNegativeTitle": "Can Trump Sustain His Embrace of Xi?",
+      "topPositiveTitle": "Can Trump Sustain His Embrace of Xi?",
       "items": [
         {
-          "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T10:38:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
+          "title": "Can Trump Sustain His Embrace of Xi?",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-19T13:03:07+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
           "tags": [
             "geopolitical",
-            "market",
-            "rates"
+            "market"
           ]
         },
         {
-          "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
-          "source": "Bloomberg Economics",
+          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T12:29:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/putin-s-central-banker-says-too-early-to-discuss-new-term",
+          "publishedAt": "2026-12-19T10:57:43+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
           "tags": [
             "geopolitical",
+            "macro_risk",
             "market"
           ]
         }
