@@ -1,16 +1,16 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-20T00:58:37.105376+09:00",
-  "sourceUpdatedAt": "2026-12-19T15:04:35+00:00",
+  "updatedAt": "2026-12-20T11:04:30.017604+09:00",
+  "sourceUpdatedAt": "2026-12-20T00:00:00+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
       "avgSentiment": -0.33,
-      "negativeCount": 2,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
       "topPositiveTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
@@ -26,21 +26,6 @@
             "jp_broad",
             "market",
             "rates",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T10:16:01+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
-          "tags": [
-            "fx",
-            "gold",
-            "jp_broad",
-            "market",
             "us_broad"
           ]
         }
@@ -59,15 +44,15 @@
       "items": []
     },
     "us_broad": {
-      "avgSentiment": -0.247,
-      "negativeCount": 3,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "avgSentiment": 0.0,
+      "negativeCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 2,
       "sourceCount": 2,
       "itemCount": 4,
       "isStale": false,
       "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "topPositiveTitle": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "topPositiveTitle": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
       "items": [
         {
           "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
@@ -84,29 +69,15 @@
           ]
         },
         {
-          "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T23:14:46+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
           "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T10:16:01+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-19T21:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
           "tags": [
-            "fx",
-            "gold",
-            "jp_broad",
             "market",
+            "rates",
             "us_broad"
           ]
         },
@@ -122,6 +93,18 @@
             "us_broad",
             "us_growth"
           ]
+        },
+        {
+          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-19T20:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+          "tags": [
+            "market",
+            "us_broad"
+          ]
         }
       ]
     },
@@ -129,13 +112,25 @@
       "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
+      "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-      "topPositiveTitle": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "topNegativeTitle": "Gensler Sees Office Demand Returning in 2027",
+      "topPositiveTitle": "Gensler Sees Office Demand Returning in 2027",
       "items": [
+        {
+          "title": "Gensler Sees Office Demand Returning in 2027",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-19T18:33:05+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+          "tags": [
+            "market",
+            "us_growth"
+          ]
+        },
         {
           "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
           "source": "Bloomberg Markets",
@@ -164,32 +159,16 @@
       "items": []
     },
     "gold": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
+      "avgSentiment": 0,
+      "negativeCount": 0,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-      "topPositiveTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-      "items": [
-        {
-          "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T10:16:01+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
-          "tags": [
-            "fx",
-            "gold",
-            "jp_broad",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "reit": {
       "avgSentiment": 0,
@@ -242,43 +221,27 @@
       ]
     },
     "fx": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
+      "avgSentiment": 0,
+      "negativeCount": 0,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-      "topPositiveTitle": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-      "items": [
-        {
-          "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-18T10:16:01+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
-          "tags": [
-            "fx",
-            "gold",
-            "jp_broad",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "rates": {
-      "avgSentiment": 0.113,
+      "avgSentiment": -0.165,
       "negativeCount": 1,
-      "positiveCount": 1,
+      "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "topPositiveTitle": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+      "topPositiveTitle": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
       "items": [
         {
           "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
@@ -295,41 +258,30 @@
           ]
         },
         {
-          "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
           "source": "Bloomberg Economics",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-18T12:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+          "publishedAt": "2026-12-19T21:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
           "tags": [
             "market",
-            "rates"
-          ]
-        },
-        {
-          "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-18T18:26:47+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5",
-          "tags": [
-            "market",
-            "rates"
+            "rates",
+            "us_broad"
           ]
         }
       ]
     },
     "commodity": {
-      "avgSentiment": 0.443,
+      "avgSentiment": 0.165,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "topPositiveTitle": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+      "topPositiveTitle": "How Struggling Cities Become Investable Again",
       "items": [
         {
           "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
@@ -350,18 +302,6 @@
           "sentimentScore": 0.33,
           "publishedAt": "2026-12-19T15:04:35+00:00",
           "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-19T07:40:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
           "tags": [
             "commodity",
             "market"
