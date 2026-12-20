@@ -1,35 +1,20 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-20T11:04:30.017604+09:00",
-  "sourceUpdatedAt": "2026-12-20T00:00:00+00:00",
+  "updatedAt": "2026-12-21T01:16:14.165526+09:00",
+  "sourceUpdatedAt": "2026-12-20T16:05:59+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
+      "avgSentiment": 0,
+      "negativeCount": 0,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "topPositiveTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "items": [
-        {
-          "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-19T10:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-          "tags": [
-            "jp_broad",
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "jp_semiconductor": {
       "avgSentiment": 0,
@@ -45,26 +30,63 @@
     },
     "us_broad": {
       "avgSentiment": 0.0,
-      "negativeCount": 1,
-      "positiveCount": 1,
-      "neutralCount": 2,
+      "negativeCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 3,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 7,
       "isStale": false,
-      "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "topPositiveTitle": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+      "topNegativeTitle": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+      "topPositiveTitle": "PIMCO Sees Strong Outlook for Bonds in 2027",
       "items": [
         {
-          "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-          "source": "Bloomberg Economics",
+          "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+          "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-19T10:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+          "publishedAt": "2026-12-20T14:33:51+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
           "tags": [
-            "jp_broad",
+            "commodity",
             "market",
-            "rates",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-20T13:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+          "tags": [
+            "fx",
+            "global_broad",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "What It Takes to Rebuild Black Wall Street",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-20T16:02:45+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+          "tags": [
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-20T13:30:12+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+          "tags": [
+            "market",
             "us_broad"
           ]
         },
@@ -80,31 +102,6 @@
             "rates",
             "us_broad"
           ]
-        },
-        {
-          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T14:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-          "tags": [
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-19T20:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
         }
       ]
     },
@@ -116,9 +113,21 @@
       "sourceCount": 1,
       "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Gensler Sees Office Demand Returning in 2027",
-      "topPositiveTitle": "Gensler Sees Office Demand Returning in 2027",
+      "topNegativeTitle": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "topPositiveTitle": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
       "items": [
+        {
+          "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-20T01:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+          "tags": [
+            "market",
+            "us_growth"
+          ]
+        },
         {
           "title": "Gensler Sees Office Demand Returning in 2027",
           "source": "Bloomberg Markets",
@@ -130,33 +139,35 @@
             "market",
             "us_growth"
           ]
-        },
-        {
-          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T14:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-          "tags": [
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
         }
       ]
     },
     "global_broad": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
+      "topNegativeTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+      "topPositiveTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+      "items": [
+        {
+          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-20T13:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+          "tags": [
+            "fx",
+            "global_broad",
+            "market",
+            "us_broad"
+          ]
+        }
+      ]
     },
     "gold": {
       "avgSentiment": 0,
@@ -202,16 +213,16 @@
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-      "topPositiveTitle": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+      "topNegativeTitle": "What We Learned About AI in 2026",
+      "topPositiveTitle": "What We Learned About AI in 2026",
       "items": [
         {
-          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+          "title": "What We Learned About AI in 2026",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T10:57:43+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+          "publishedAt": "2026-12-20T15:04:11+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
           "tags": [
             "geopolitical",
             "macro_risk",
@@ -221,40 +232,53 @@
       ]
     },
     "fx": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "rates": {
-      "avgSentiment": -0.165,
+      "avgSentiment": -0.33,
       "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "topPositiveTitle": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+      "topNegativeTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+      "topPositiveTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
       "items": [
         {
-          "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-          "source": "Bloomberg Economics",
+          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+          "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-19T10:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+          "publishedAt": "2026-12-20T13:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
           "tags": [
-            "jp_broad",
+            "fx",
+            "global_broad",
             "market",
-            "rates",
             "us_broad"
+          ]
+        }
+      ]
+    },
+    "rates": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 2,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "isStale": false,
+      "topNegativeTitle": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+      "topPositiveTitle": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+      "items": [
+        {
+          "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-20T13:10:00+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+          "tags": [
+            "market",
+            "rates"
           ]
         },
         {
@@ -273,38 +297,27 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.165,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 1,
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "topPositiveTitle": "How Struggling Cities Become Investable Again",
+      "topNegativeTitle": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+      "topPositiveTitle": "US Senate Confirms New Wall Street Regulators, CFPB Director",
       "items": [
         {
-          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+          "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T14:56:56+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-20T14:33:51+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
           "tags": [
             "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "How Struggling Cities Become Investable Again",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-19T15:04:35+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
-          "tags": [
-            "commodity",
-            "market"
+            "market",
+            "us_broad"
           ]
         }
       ]
@@ -314,36 +327,37 @@
       "negativeCount": 0,
       "positiveCount": 0,
       "neutralCount": 2,
-      "sourceCount": 1,
+      "sourceCount": 2,
       "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Can Trump Sustain His Embrace of Xi?",
-      "topPositiveTitle": "Can Trump Sustain His Embrace of Xi?",
+      "topNegativeTitle": "What We Learned About AI in 2026",
+      "topPositiveTitle": "What We Learned About AI in 2026",
       "items": [
         {
-          "title": "Can Trump Sustain His Embrace of Xi?",
+          "title": "What We Learned About AI in 2026",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T13:03:07+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
-          "tags": [
-            "geopolitical",
-            "market"
-          ]
-        },
-        {
-          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T10:57:43+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+          "publishedAt": "2026-12-20T15:04:11+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
           "tags": [
             "geopolitical",
             "macro_risk",
             "market"
           ]
+        },
+        {
+          "title": "米トランプ政権“イスラエルへの武器売却計画を議会通知”報道",
+          "source": "NHK 経済",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-20T05:14:00+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94537",
+          "tags": [
+            "geopolitical",
+            "market"
+          ],
+          "titleJa": "米トランプ政権“イスラエルへの武器売却計画を議会通知”報道"
         }
       ]
     }
