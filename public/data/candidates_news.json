@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-21T01:16:14.165526+09:00",
-  "sourceUpdatedAt": "2026-12-20T16:05:59+00:00",
+  "updatedAt": "2026-12-21T11:25:36.746528+09:00",
+  "sourceUpdatedAt": "2026-12-21T02:14:10+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,76 +17,64 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.335,
       "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "us_broad": {
-      "avgSentiment": 0.0,
-      "negativeCount": 2,
-      "positiveCount": 2,
-      "neutralCount": 3,
-      "sourceCount": 2,
-      "itemCount": 7,
-      "isStale": false,
-      "topNegativeTitle": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-      "topPositiveTitle": "PIMCO Sees Strong Outlook for Bonds in 2027",
+      "topNegativeTitle": "Japan Chip-Gear Stocks Fall on Concern Over US Export Controls",
+      "topPositiveTitle": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
       "items": [
         {
-          "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-20T14:33:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-          "tags": [
-            "commodity",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-20T13:30:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-          "tags": [
-            "fx",
-            "global_broad",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "What It Takes to Rebuild Black Wall Street",
+          "title": "Japan Chip-Gear Stocks Fall on Concern Over US Export Controls",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-20T16:02:45+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+          "publishedAt": "2026-12-21T02:14:10+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls",
           "tags": [
-            "market",
-            "us_broad"
+            "jp_semiconductor",
+            "market"
           ]
         },
         {
-          "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+          "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-20T16:41:45+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        }
+      ]
+    },
+    "us_broad": {
+      "avgSentiment": 0.333,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 2,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "isStale": false,
+      "topNegativeTitle": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+      "topPositiveTitle": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
+      "items": [
+        {
+          "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-20T13:30:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+          "publishedAt": "2026-12-20T20:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
           "tags": [
             "market",
+            "rates",
             "us_broad"
           ]
         },
@@ -102,74 +90,64 @@
             "rates",
             "us_broad"
           ]
+        },
+        {
+          "title": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-20T22:04:44+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+          "tags": [
+            "commodity",
+            "market",
+            "us_broad",
+            "us_growth"
+          ]
         }
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0.835,
       "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 0,
       "sourceCount": 1,
       "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-      "topPositiveTitle": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "topNegativeTitle": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
+      "topPositiveTitle": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
       "items": [
         {
-          "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+          "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-20T01:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-20T16:41:45+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
           "tags": [
+            "jp_semiconductor",
             "market",
             "us_growth"
           ]
         },
         {
-          "title": "Gensler Sees Office Demand Returning in 2027",
+          "title": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-19T18:33:05+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-20T22:04:44+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
           "tags": [
+            "commodity",
             "market",
+            "us_broad",
             "us_growth"
           ]
         }
       ]
     },
     "global_broad": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-      "topPositiveTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-      "items": [
-        {
-          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-20T13:30:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-          "tags": [
-            "fx",
-            "global_broad",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
-    },
-    "gold": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -180,6 +158,32 @@
       "topNegativeTitle": null,
       "topPositiveTitle": null,
       "items": []
+    },
+    "gold": {
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+      "topPositiveTitle": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+      "items": [
+        {
+          "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-20T23:44:11+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+          "tags": [
+            "fx",
+            "gold",
+            "market"
+          ]
+        }
+      ]
     },
     "reit": {
       "avgSentiment": 0,
@@ -206,32 +210,6 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "What We Learned About AI in 2026",
-      "topPositiveTitle": "What We Learned About AI in 2026",
-      "items": [
-        {
-          "title": "What We Learned About AI in 2026",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-20T15:04:11+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
-          "tags": [
-            "geopolitical",
-            "macro_risk",
-            "market"
-          ]
-        }
-      ]
-    },
-    "fx": {
       "avgSentiment": -0.33,
       "negativeCount": 1,
       "positiveCount": 0,
@@ -239,46 +217,97 @@
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-      "topPositiveTitle": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+      "topNegativeTitle": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+      "topPositiveTitle": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
       "items": [
         {
-          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+          "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-20T13:30:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+          "publishedAt": "2026-12-21T00:54:38+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+          "tags": [
+            "macro_risk",
+            "market",
+            "rates"
+          ]
+        }
+      ]
+    },
+    "fx": {
+      "avgSentiment": -0.165,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
+      "isStale": false,
+      "topNegativeTitle": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+      "topPositiveTitle": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push",
+      "items": [
+        {
+          "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-20T23:44:11+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
           "tags": [
             "fx",
-            "global_broad",
-            "market",
-            "us_broad"
+            "gold",
+            "market"
+          ]
+        },
+        {
+          "title": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-21T01:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-richest-city-body-eyes-foreign-debt-in-infrastructure-push",
+          "tags": [
+            "fx",
+            "market"
           ]
         }
       ]
     },
     "rates": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.11,
+      "negativeCount": 1,
       "positiveCount": 0,
       "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
-      "topPositiveTitle": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+      "topNegativeTitle": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+      "topPositiveTitle": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
       "items": [
         {
-          "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+          "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-21T00:54:38+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+          "tags": [
+            "macro_risk",
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-20T13:10:00+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+          "publishedAt": "2026-12-20T20:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
           "tags": [
             "market",
-            "rates"
+            "rates",
+            "us_broad"
           ]
         },
         {
@@ -297,52 +326,65 @@
       ]
     },
     "commodity": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
-      "positiveCount": 0,
+      "avgSentiment": 0.665,
+      "negativeCount": 0,
+      "positiveCount": 2,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-      "topPositiveTitle": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 21",
+      "topPositiveTitle": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
       "items": [
         {
-          "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+          "title": "Latest Oil Market News and Analysis for Dec. 21",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-20T14:33:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-20T23:05:12+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-20T22:04:44+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
           "tags": [
             "commodity",
             "market",
-            "us_broad"
+            "us_broad",
+            "us_growth"
           ]
         }
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0.11,
       "negativeCount": 0,
-      "positiveCount": 0,
+      "positiveCount": 1,
       "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "What We Learned About AI in 2026",
-      "topPositiveTitle": "What We Learned About AI in 2026",
+      "topNegativeTitle": "Israel Gives Hamas Three Months to Disarm or Face Action",
+      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 21",
       "items": [
         {
-          "title": "What We Learned About AI in 2026",
+          "title": "Israel Gives Hamas Three Months to Disarm or Face Action",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-20T15:04:11+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+          "publishedAt": "2026-12-20T20:23:06+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
           "tags": [
             "geopolitical",
-            "macro_risk",
             "market"
           ]
         },
@@ -358,6 +400,19 @@
             "market"
           ],
           "titleJa": "米トランプ政権“イスラエルへの武器売却計画を議会通知”報道"
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 21",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-20T23:05:12+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
         }
       ]
     }
