@@ -1,44 +1,84 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-22T11:52:49.511950+09:00",
-  "sourceUpdatedAt": "2026-12-22T02:46:28+00:00",
+  "updatedAt": "2026-12-22T19:36:56.490968+09:00",
+  "sourceUpdatedAt": "2026-12-22T10:32:13+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "jp_semiconductor": {
-      "avgSentiment": -0.335,
-      "negativeCount": 1,
-      "positiveCount": 1,
-      "neutralCount": 0,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "isStale": false,
-      "topNegativeTitle": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
-      "topPositiveTitle": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand",
+      "topNegativeTitle": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+      "topPositiveTitle": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
       "items": [
         {
-          "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T05:46:58+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
+          "tags": [
+            "jp_broad",
+            "market"
+          ]
+        }
+      ]
+    },
+    "jp_semiconductor": {
+      "avgSentiment": 0.134,
+      "negativeCount": 1,
+      "positiveCount": 2,
+      "neutralCount": 2,
+      "sourceCount": 2,
+      "itemCount": 5,
+      "isStale": false,
+      "topNegativeTitle": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+      "topPositiveTitle": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
+      "items": [
+        {
+          "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
+          "sentimentScore": -0.33,
           "publishedAt": "2026-12-21T22:06:56+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
           "tags": [
-            "fx",
+            "jp_semiconductor",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T09:39:35+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+          "tags": [
             "jp_semiconductor",
             "market",
-            "us_broad"
+            "us_broad",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T07:09:19+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+          "tags": [
+            "geopolitical",
+            "global_broad",
+            "jp_semiconductor",
+            "market"
           ]
         },
         {
@@ -52,47 +92,57 @@
             "jp_semiconductor",
             "market"
           ]
+        },
+        {
+          "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-22T07:40:36+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
+          "tags": [
+            "jp_semiconductor",
+            "market"
+          ]
         }
       ]
     },
     "us_broad": {
-      "avgSentiment": 0.066,
+      "avgSentiment": -0.11,
       "negativeCount": 1,
-      "positiveCount": 2,
+      "positiveCount": 0,
       "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 5,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
-      "topPositiveTitle": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
+      "topNegativeTitle": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
+      "topPositiveTitle": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
       "items": [
         {
-          "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+          "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-21T22:06:56+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-22T09:51:19+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
           "tags": [
-            "fx",
-            "jp_semiconductor",
             "market",
+            "rates",
             "us_broad"
           ]
         },
         {
-          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+          "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+          "publishedAt": "2026-12-22T09:39:35+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
           "tags": [
-            "commodity",
-            "gold",
+            "jp_semiconductor",
             "market",
-            "rates",
-            "us_broad"
+            "us_broad",
+            "us_growth"
           ]
         },
         {
@@ -106,59 +156,64 @@
             "market",
             "us_broad"
           ]
-        },
-        {
-          "title": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-20T22:04:44+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-21T13:48:08+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
         }
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.5,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
-      "topPositiveTitle": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+      "topNegativeTitle": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "topPositiveTitle": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
       "items": [
         {
-          "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+          "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.5,
-          "publishedAt": "2026-12-21T15:30:52+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T09:39:35+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
           "tags": [
+            "jp_semiconductor",
             "market",
+            "us_broad",
             "us_growth"
           ]
         }
       ]
     },
     "global_broad": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+      "topPositiveTitle": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+      "items": [
+        {
+          "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T07:09:19+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+          "tags": [
+            "geopolitical",
+            "global_broad",
+            "jp_semiconductor",
+            "market"
+          ]
+        }
+      ]
+    },
+    "gold": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -169,34 +224,6 @@
       "topNegativeTitle": null,
       "topPositiveTitle": null,
       "items": []
-    },
-    "gold": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "topPositiveTitle": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "items": [
-        {
-          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        }
-      ]
     },
     "reit": {
       "avgSentiment": 0,
@@ -223,107 +250,117 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.0,
-      "negativeCount": 1,
-      "positiveCount": 1,
-      "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "avgSentiment": -0.2,
+      "negativeCount": 2,
+      "positiveCount": 0,
+      "neutralCount": 3,
+      "sourceCount": 3,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Australia Now in ‘Mild Recession’: Economist",
-      "topPositiveTitle": "Can Berlin Seize Its Way Out of a Housing Crisis?",
+      "topNegativeTitle": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
+      "topPositiveTitle": "Australian Miner PLS Eyes More Lithium Sales in Spot Market",
       "items": [
         {
-          "title": "Australia Now in ‘Mild Recession’: Economist",
+          "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-21T05:30:47+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/australia-now-in-mild-recession-economist-video",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-22T07:10:19+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
           "tags": [
-            "commodity",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
-          "tags": [
-            "commodity",
             "geopolitical",
             "macro_risk",
             "market"
           ]
         },
         {
-          "title": "Can Berlin Seize Its Way Out of a Housing Crisis?",
+          "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-21T22:06:56+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+          "tags": [
+            "jp_semiconductor",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Australian Miner PLS Eyes More Lithium Sales in Spot Market",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T04:33:58+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
+          "tags": [
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Can Berlin ‘Socialize’ Away a Housing Crisis?",
           "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
           "publishedAt": "2026-12-21T17:48:53+00:00",
           "url": "https://www.bloomberg.com/news/videos/2026-12-21/can-berlin-seize-its-way-out-of-a-housing-crisis-video",
           "tags": [
             "macro_risk",
             "market"
           ]
+        },
+        {
+          "title": "高市首相 SDGs取り組み加速へ 2027年中をめどに指針改定を指示",
+          "source": "NHK 経済",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T10:21:21+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95684",
+          "tags": [
+            "macro_risk",
+            "market"
+          ],
+          "titleJa": "高市首相 SDGs取り組み加速へ 2027年中をめどに指針改定を指示"
         }
       ]
     },
     "fx": {
-      "avgSentiment": -0.335,
-      "negativeCount": 1,
-      "positiveCount": 1,
+      "avgSentiment": 0,
+      "negativeCount": 0,
+      "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 2,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
-      "topPositiveTitle": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-      "items": [
-        {
-          "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-21T22:06:56+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "fx",
-            "jp_semiconductor",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-21T20:50:07+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
-          "tags": [
-            "fx",
-            "market"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "rates": {
-      "avgSentiment": -0.11,
-      "negativeCount": 1,
+      "avgSentiment": -0.165,
+      "negativeCount": 2,
       "positiveCount": 0,
       "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
-      "topPositiveTitle": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes",
+      "topNegativeTitle": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
+      "topPositiveTitle": "ECB’s Kazaks Says Some Rate Increase May Still Be Needed",
       "items": [
+        {
+          "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-22T09:51:19+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
+          "tags": [
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
         {
           "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
           "source": "Bloomberg Economics",
@@ -331,6 +368,18 @@
           "sentimentScore": -0.33,
           "publishedAt": "2026-12-21T12:18:33+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-banks-offer-higher-rates-than-boe-for-first-time-since-2020",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "ECB’s Kazaks Says Some Rate Increase May Still Be Needed",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T06:18:43+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/ecb-european-central-bank-martins-kazaks-rate-increase",
           "tags": [
             "market",
             "rates"
@@ -347,126 +396,94 @@
             "market",
             "rates"
           ]
-        },
-        {
-          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "rates",
-            "us_broad"
-          ]
         }
       ]
     },
     "commodity": {
-      "avgSentiment": 0.112,
-      "negativeCount": 1,
-      "positiveCount": 2,
-      "neutralCount": 3,
-      "sourceCount": 3,
-      "itemCount": 6,
+      "avgSentiment": 0.165,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Australia Now in ‘Mild Recession’: Economist",
+      "topNegativeTitle": "Radiant World Founder on Fraud Allegations",
       "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 22",
       "items": [
         {
-          "title": "Australia Now in ‘Mild Recession’: Economist",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-21T05:30:47+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/australia-now-in-mild-recession-economist-video",
-          "tags": [
-            "commodity",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+          "title": "Radiant World Founder on Fraud Allegations",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+          "publishedAt": "2026-12-22T07:14:46+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
           "tags": [
             "commodity",
-            "gold",
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "macro_risk",
             "market"
           ]
         },
         {
-          "title": "高市首相動静 2026年12月21日",
-          "source": "NHK 経済",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T00:06:27+00:00",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95451",
-          "tags": [
-            "commodity",
-            "market"
-          ],
-          "titleJa": "高市首相動静 2026年12月21日"
-        },
-        {
-          "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
+          "title": "Latest Oil Market News and Analysis for Dec. 22",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-21T20:29:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
+          "publishedAt": "2026-12-21T23:02:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
           "tags": [
             "commodity",
+            "geopolitical",
             "market"
           ]
         }
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.168,
-      "negativeCount": 0,
+      "avgSentiment": -0.068,
+      "negativeCount": 1,
       "positiveCount": 1,
       "neutralCount": 3,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+      "topNegativeTitle": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
       "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 22",
       "items": [
         {
-          "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+          "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-22T07:10:19+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
+          "tags": [
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T23:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+          "publishedAt": "2026-12-22T07:09:19+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
           "tags": [
-            "commodity",
             "geopolitical",
-            "macro_risk",
+            "global_broad",
+            "jp_semiconductor",
+            "market"
+          ]
+        },
+        {
+          "title": "Israel’s Eisenkot to Meet Trump Later Tuesday",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T07:07:19+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
+          "tags": [
+            "geopolitical",
             "market"
           ]
         },
@@ -483,22 +500,10 @@
           ]
         },
         {
-          "title": "Ukraine Central Bank Backs Oliinyk as Next Acting Governor",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T08:17:49+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-backs-oliinyk-as-next-acting-governor",
-          "tags": [
-            "geopolitical",
-            "market"
-          ]
-        },
-        {
           "title": "Latest Oil Market News and Analysis for Dec. 22",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.67,
+          "sentimentScore": 0.33,
           "publishedAt": "2026-12-21T23:02:32+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
           "tags": [
