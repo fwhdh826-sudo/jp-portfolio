@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-22T05:22:06.211767+09:00",
-  "sourceUpdatedAt": "2026-12-21T20:05:27+00:00",
+  "updatedAt": "2026-12-22T11:52:49.511950+09:00",
+  "sourceUpdatedAt": "2026-12-22T02:46:28+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -17,63 +17,81 @@
       "items": []
     },
     "jp_semiconductor": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
-      "isStale": false,
-      "topNegativeTitle": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
-      "topPositiveTitle": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
-      "items": [
-        {
-          "title": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T00:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        }
-      ]
-    },
-    "us_broad": {
-      "avgSentiment": 0.333,
-      "negativeCount": 0,
-      "positiveCount": 3,
-      "neutralCount": 3,
+      "avgSentiment": -0.335,
+      "negativeCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
       "sourceCount": 2,
-      "itemCount": 6,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
-      "topPositiveTitle": "S&P 500 Eyes Best Four-Day Rally Since 2025 as Tech Fuels Gains",
+      "topNegativeTitle": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+      "topPositiveTitle": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand",
       "items": [
         {
-          "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+          "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T19:22:13+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-21T22:06:56+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
           "tags": [
+            "fx",
+            "jp_semiconductor",
             "market",
             "us_broad"
           ]
         },
         {
-          "title": "Bloomberg Surveillance 12/21/2026 | S&P 500 Set for Longest Winning Run Since October",
+          "title": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand",
+          "source": "Bloomberg Economics",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-22T01:30:40+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/korea-raises-growth-outlook-as-chip-boom-boosts-domestic-demand",
+          "tags": [
+            "jp_semiconductor",
+            "market"
+          ]
+        }
+      ]
+    },
+    "us_broad": {
+      "avgSentiment": 0.066,
+      "negativeCount": 1,
+      "positiveCount": 2,
+      "neutralCount": 2,
+      "sourceCount": 2,
+      "itemCount": 5,
+      "isStale": false,
+      "topNegativeTitle": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+      "topPositiveTitle": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
+      "items": [
+        {
+          "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-21T22:06:56+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+          "tags": [
+            "fx",
+            "jp_semiconductor",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T17:09:17+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-surveillance-12-21-2026-video",
+          "publishedAt": "2026-12-21T23:45:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
           "tags": [
+            "commodity",
+            "gold",
             "market",
+            "rates",
             "us_broad"
           ]
         },
@@ -90,25 +108,24 @@
           ]
         },
         {
-          "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+          "title": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-21T13:15:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
+          "publishedAt": "2026-12-20T22:04:44+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
           "tags": [
             "market",
-            "rates",
             "us_broad"
           ]
         },
         {
-          "title": "S&P 500 Eyes Best Four-Day Gain Since April 2025: Markets Wrap",
+          "title": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-20T22:04:44+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-21T13:48:08+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
           "tags": [
             "market",
             "us_broad"
@@ -117,37 +134,24 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0.5,
       "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 2,
-      "sourceCount": 2,
-      "itemCount": 2,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
-      "topPositiveTitle": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+      "topNegativeTitle": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+      "topPositiveTitle": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
       "items": [
         {
-          "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+          "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
+          "sentiment": "positive",
+          "sentimentScore": 0.5,
           "publishedAt": "2026-12-21T15:30:52+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
           "tags": [
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T00:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand",
-          "tags": [
-            "jp_semiconductor",
             "market",
             "us_growth"
           ]
@@ -167,28 +171,29 @@
       "items": []
     },
     "gold": {
-      "avgSentiment": -0.67,
-      "negativeCount": 1,
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-      "topPositiveTitle": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+      "topNegativeTitle": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+      "topPositiveTitle": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
       "items": [
         {
-          "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-20T23:44:11+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-21T23:45:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
           "tags": [
             "commodity",
             "gold",
             "market",
-            "rates"
+            "rates",
+            "us_broad"
           ]
         }
       ]
@@ -218,15 +223,15 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.085,
-      "negativeCount": 2,
-      "positiveCount": 2,
-      "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 4,
+      "avgSentiment": 0.0,
+      "negativeCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 1,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
       "topNegativeTitle": "Australia Now in ‘Mild Recession’: Economist",
-      "topPositiveTitle": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+      "topPositiveTitle": "Can Berlin Seize Its Way Out of a Housing Crisis?",
       "items": [
         {
           "title": "Australia Now in ‘Mild Recession’: Economist",
@@ -242,16 +247,17 @@
           ]
         },
         {
-          "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-21T00:54:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+          "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-21T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
           "tags": [
+            "commodity",
+            "geopolitical",
             "macro_risk",
-            "market",
-            "rates"
+            "market"
           ]
         },
         {
@@ -265,40 +271,41 @@
             "macro_risk",
             "market"
           ]
-        },
-        {
-          "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-21T03:58:53+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
-          "tags": [
-            "geopolitical",
-            "macro_risk",
-            "market"
-          ]
         }
       ]
     },
     "fx": {
-      "avgSentiment": 0.33,
-      "negativeCount": 0,
+      "avgSentiment": -0.335,
+      "negativeCount": 1,
       "positiveCount": 1,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Copper Advances on Weakening Dollar and Supply Disruptions",
-      "topPositiveTitle": "Copper Advances on Weakening Dollar and Supply Disruptions",
+      "topNegativeTitle": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+      "topPositiveTitle": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
       "items": [
         {
-          "title": "Copper Advances on Weakening Dollar and Supply Disruptions",
+          "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -1.0,
+          "publishedAt": "2026-12-21T22:06:56+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+          "tags": [
+            "fx",
+            "jp_semiconductor",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-21T02:35:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
+          "publishedAt": "2026-12-21T20:50:07+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
           "tags": [
             "fx",
             "market"
@@ -307,30 +314,16 @@
       ]
     },
     "rates": {
-      "avgSentiment": -0.25,
-      "negativeCount": 3,
-      "positiveCount": 1,
-      "neutralCount": 0,
+      "avgSentiment": -0.11,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-      "topPositiveTitle": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+      "topNegativeTitle": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
+      "topPositiveTitle": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes",
       "items": [
-        {
-          "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-20T23:44:11+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "rates"
-          ]
-        },
         {
           "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
           "source": "Bloomberg Economics",
@@ -344,26 +337,27 @@
           ]
         },
         {
-          "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+          "title": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes",
           "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-21T00:54:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T00:30:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/rba-paused-to-wait-for-new-data-assess-impact-of-earlier-hikes",
           "tags": [
-            "macro_risk",
             "market",
             "rates"
           ]
         },
         {
-          "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
           "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-21T13:15:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-21T23:45:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
           "tags": [
+            "commodity",
+            "gold",
             "market",
             "rates",
             "us_broad"
@@ -372,30 +366,16 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.0,
-      "negativeCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 4,
+      "avgSentiment": 0.112,
+      "negativeCount": 1,
+      "positiveCount": 2,
+      "neutralCount": 3,
+      "sourceCount": 3,
+      "itemCount": 6,
       "isStale": false,
-      "topNegativeTitle": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 21",
+      "topNegativeTitle": "Australia Now in ‘Mild Recession’: Economist",
+      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 22",
       "items": [
-        {
-          "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-20T23:44:11+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "rates"
-          ]
-        },
         {
           "title": "Australia Now in ‘Mild Recession’: Economist",
           "source": "Bloomberg Economics",
@@ -410,24 +390,54 @@
           ]
         },
         {
-          "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
+          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T19:35:08+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
+          "publishedAt": "2026-12-21T23:45:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
           "tags": [
             "commodity",
+            "gold",
+            "market",
+            "rates",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-21T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
             "market"
           ]
         },
         {
-          "title": "Latest Oil Market News and Analysis for Dec. 21",
+          "title": "高市首相動静 2026年12月21日",
+          "source": "NHK 経済",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T00:06:27+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95451",
+          "tags": [
+            "commodity",
+            "market"
+          ],
+          "titleJa": "高市首相動静 2026年12月21日"
+        },
+        {
+          "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-20T23:05:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-21T20:29:38+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
           "tags": [
             "commodity",
             "market"
@@ -436,16 +446,30 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.223,
+      "avgSentiment": 0.168,
       "negativeCount": 0,
       "positiveCount": 1,
-      "neutralCount": 2,
-      "sourceCount": 1,
-      "itemCount": 3,
+      "neutralCount": 3,
+      "sourceCount": 2,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
-      "topPositiveTitle": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+      "topNegativeTitle": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 22",
       "items": [
+        {
+          "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-21T23:00:00+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
         {
           "title": "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
           "source": "Bloomberg Economics",
@@ -471,15 +495,15 @@
           ]
         },
         {
-          "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-          "source": "Bloomberg Economics",
+          "title": "Latest Oil Market News and Analysis for Dec. 22",
+          "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.67,
-          "publishedAt": "2026-12-21T03:58:53+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
+          "publishedAt": "2026-12-21T23:02:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
           "tags": [
+            "commodity",
             "geopolitical",
-            "macro_risk",
             "market"
           ]
         }
