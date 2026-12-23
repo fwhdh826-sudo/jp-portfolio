@@ -1,69 +1,42 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-23T10:37:05.755661+09:00",
-  "sourceUpdatedAt": "2026-12-23T01:01:16+00:00",
+  "updatedAt": "2026-12-23T19:38:21.058983+09:00",
+  "sourceUpdatedAt": "2026-12-23T10:16:50+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
+      "avgSentiment": 0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
+      "isStale": false,
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
+    },
+    "jp_semiconductor": {
       "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 3,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
-      "topPositiveTitle": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+      "topNegativeTitle": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
+      "topPositiveTitle": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
       "items": [
         {
-          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
-          "source": "Bloomberg Economics",
+          "title": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T05:46:58+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
+          "publishedAt": "2026-12-23T03:49:04+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
           "tags": [
-            "jp_broad",
+            "jp_semiconductor",
             "market"
-          ]
-        }
-      ]
-    },
-    "jp_semiconductor": {
-      "avgSentiment": -0.12,
-      "negativeCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 2,
-      "sourceCount": 2,
-      "itemCount": 5,
-      "isStale": false,
-      "topNegativeTitle": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-      "topPositiveTitle": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
-      "items": [
-        {
-          "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-21T22:06:56+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.6,
-          "publishedAt": "2026-12-22T09:39:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
           ]
         },
         {
@@ -90,56 +63,54 @@
             "jp_semiconductor",
             "market"
           ]
-        },
-        {
-          "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-22T22:05:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "jp_semiconductor",
-            "market"
-          ]
         }
       ]
     },
     "us_broad": {
-      "avgSentiment": -0.835,
-      "negativeCount": 2,
+      "avgSentiment": -0.11,
+      "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 0,
+      "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "topPositiveTitle": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+      "topNegativeTitle": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
+      "topPositiveTitle": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
       "items": [
         {
-          "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+          "title": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -1.0,
+          "sentimentScore": -0.33,
           "publishedAt": "2026-12-22T23:55:51+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
           "tags": [
-            "commodity",
             "gold",
             "market",
             "us_broad"
           ]
         },
         {
-          "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+          "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T08:34:28+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
           "tags": [
-            "commodity",
-            "gold",
+            "fx",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T22:05:38+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+          "tags": [
             "market",
             "rates",
             "us_broad"
@@ -148,57 +119,6 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": -0.423,
-      "negativeCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "isStale": false,
-      "topNegativeTitle": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-      "topPositiveTitle": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-      "items": [
-        {
-          "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-21T22:06:56+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.6,
-          "publishedAt": "2026-12-22T09:39:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T00:01:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-          "tags": [
-            "market",
-            "us_growth"
-          ]
-        }
-      ]
-    },
-    "global_broad": {
       "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
@@ -210,43 +130,79 @@
       "topPositiveTitle": null,
       "items": []
     },
-    "gold": {
-      "avgSentiment": -0.835,
-      "negativeCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 0,
+    "global_broad": {
+      "avgSentiment": 0.333,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "topPositiveTitle": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+      "topNegativeTitle": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+      "topPositiveTitle": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
       "items": [
         {
-          "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+          "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-22T23:55:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T07:47:48+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
           "tags": [
             "commodity",
-            "gold",
-            "market",
-            "us_broad"
+            "geopolitical",
+            "global_broad",
+            "market"
           ]
         },
         {
-          "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+          "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T07:37:56+00:00",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
+          "tags": [
+            "global_broad",
+            "market"
+          ]
+        },
+        {
+          "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-23T08:22:36+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
           "tags": [
             "commodity",
+            "global_broad",
+            "market"
+          ]
+        }
+      ]
+    },
+    "gold": {
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
+      "topPositiveTitle": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
+      "items": [
+        {
+          "title": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-22T23:55:51+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+          "tags": [
             "gold",
             "market",
-            "rates",
             "us_broad"
           ]
         }
@@ -277,25 +233,36 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.055,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 5,
-      "sourceCount": 2,
-      "itemCount": 6,
+      "positiveCount": 0,
+      "neutralCount": 4,
+      "sourceCount": 3,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-      "topPositiveTitle": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
+      "topNegativeTitle": "British Tin Can Fights for Its Own Survival",
+      "topPositiveTitle": "British Tin Can Fights for Its Own Survival",
       "items": [
         {
-          "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+          "title": "British Tin Can Fights for Its Own Survival",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T22:34:42+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+          "publishedAt": "2026-12-23T08:17:23+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
           "tags": [
-            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T05:00:32+00:00",
+          "url": "https://www.bloomberg.com/news/features/2026-12-23/uk-tin-can-fights-for-survival-as-doomsday-preppers-stock-up",
+          "tags": [
             "macro_risk",
             "market"
           ]
@@ -314,100 +281,90 @@
           ]
         },
         {
-          "title": "Paraguay prepara emisión de bonos por US$2.000 millones tras crisis de Ueno",
-          "source": "Bloomberg Economics",
+          "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
+          "source": "NHK 経済",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T16:14:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/paraguay-prepara-emision-de-bonos-por-us-2-000-millones-tras-crisis-de-ueno-mxywm1yp",
+          "publishedAt": "2026-12-23T06:31:52+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
           "tags": [
+            "geopolitical",
             "macro_risk",
             "market"
-          ]
-        },
-        {
-          "title": "Paraguay Plans $2 Billion Global Bond Sale in Post-Crisis Test",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T14:19:16+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/paraguay-plans-2-billion-global-bond-sale-in-post-crisis-test",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Can Berlin ‘Socialize’ Away a Housing Crisis?",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-21T17:48:53+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/can-berlin-seize-its-way-out-of-a-housing-crisis-video",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
+          ],
+          "titleJa": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”"
         }
       ]
     },
     "fx": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
+      "topNegativeTitle": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+      "topPositiveTitle": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+      "items": [
+        {
+          "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T08:34:28+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
+          "tags": [
+            "fx",
+            "market",
+            "us_broad"
+          ]
+        }
+      ]
     },
     "rates": {
-      "avgSentiment": -0.557,
-      "negativeCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "avgSentiment": 0.333,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 2,
       "sourceCount": 2,
       "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
-      "topPositiveTitle": "ECB’s Kazaks Says Some Rate Increase May Still Be Needed",
+      "topNegativeTitle": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
+      "topPositiveTitle": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
       "items": [
         {
-          "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-22T22:39:05+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+          "title": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T08:56:20+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says",
           "tags": [
             "market",
             "rates"
           ]
         },
         {
-          "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-22T22:05:38+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
           "tags": [
-            "commodity",
-            "gold",
             "market",
             "rates",
             "us_broad"
           ]
         },
         {
-          "title": "ECB’s Kazaks Says Some Rate Increase May Still Be Needed",
+          "title": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
           "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T06:18:43+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/ecb-european-central-bank-martins-kazaks-rate-increase",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-23T07:33:15+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion",
           "tags": [
             "market",
             "rates"
@@ -416,141 +373,153 @@
       ]
     },
     "commodity": {
-      "avgSentiment": -0.143,
-      "negativeCount": 3,
+      "avgSentiment": 0.057,
+      "negativeCount": 2,
       "positiveCount": 1,
       "neutralCount": 3,
       "sourceCount": 2,
-      "itemCount": 7,
+      "itemCount": 6,
       "isStale": false,
-      "topNegativeTitle": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "topPositiveTitle": "Latest Oil Market News and Analysis for Dec. 23",
+      "topNegativeTitle": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
+      "topPositiveTitle": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
       "items": [
         {
-          "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -1.0,
-          "publishedAt": "2026-12-22T23:55:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-21T23:45:50+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
+          "title": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
           "source": "Bloomberg Economics",
           "sentiment": "negative",
           "sentimentScore": -0.33,
-          "publishedAt": "2026-12-22T10:44:35+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
+          "publishedAt": "2026-12-23T02:56:31+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales",
           "tags": [
             "commodity",
             "market"
           ]
         },
         {
-          "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+          "title": "Latest Oil Market News and Analysis for Dec. 23",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T23:20:13+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-22T23:02:40+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
           "tags": [
             "commodity",
+            "geopolitical",
             "market"
           ]
         },
         {
-          "title": "Venezuela Grants Shell Exploration License for Offshore Field",
+          "title": "European Gas Fluctuates",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T21:59:22+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
+          "publishedAt": "2026-12-23T08:13:43+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
           "tags": [
             "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T07:51:04+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T07:47:48+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "global_broad",
             "market"
           ]
         }
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.073,
+      "negativeCount": 2,
       "positiveCount": 0,
-      "neutralCount": 4,
-      "sourceCount": 2,
-      "itemCount": 4,
+      "neutralCount": 7,
+      "sourceCount": 3,
+      "itemCount": 9,
       "isStale": false,
-      "topNegativeTitle": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-      "topPositiveTitle": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+      "topNegativeTitle": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+      "topPositiveTitle": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
       "items": [
         {
-          "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+          "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-23T02:04:54+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
+          "tags": [
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 23",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-22T23:02:40+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T22:34:42+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+          "publishedAt": "2026-12-23T09:47:52+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
           "tags": [
             "geopolitical",
-            "macro_risk",
             "market"
           ]
         },
         {
-          "title": "IMF Approves $1.6 Billion in Fresh Financing for Ukraine",
-          "source": "Bloomberg Economics",
+          "title": "European Gas Fluctuates",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T19:13:25+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/imf-approves-1-6-billion-in-fresh-financing-for-ukraine",
+          "publishedAt": "2026-12-23T08:13:43+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
           "tags": [
+            "commodity",
             "geopolitical",
-            "macro_risk",
             "market"
           ]
         },
         {
-          "title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
-          "source": "Bloomberg Economics",
+          "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
+          "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T18:18:09+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
+          "publishedAt": "2026-12-23T07:51:04+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
           "tags": [
-            "geopolitical",
-            "jp_semiconductor",
-            "market"
-          ]
-        },
-        {
-          "title": "How Iran is keeping trade flowing despite US blockade",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T12:00:01+00:00",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/how-iran-is-keeping-trade-flowing-despite-us-blockade",
-          "tags": [
+            "commodity",
             "geopolitical",
             "market"
           ]
