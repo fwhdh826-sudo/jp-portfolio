@@ -1,7 +1,7 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-23T19:38:21.058983+09:00",
-  "sourceUpdatedAt": "2026-12-23T10:16:50+00:00",
+  "updatedAt": "2026-12-24T03:02:04.472346+09:00",
+  "sourceUpdatedAt": "2026-12-23T17:53:56+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
@@ -18,48 +18,37 @@
     },
     "jp_semiconductor": {
       "avgSentiment": 0.0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 3,
+      "negativeCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
-      "topPositiveTitle": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
+      "topNegativeTitle": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
+      "topPositiveTitle": "US-China trade truce and chips",
       "items": [
         {
-          "title": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
+          "title": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T03:49:04+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-23T13:22:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
           "tags": [
             "jp_semiconductor",
-            "market"
+            "market",
+            "us_broad",
+            "us_growth"
           ]
         },
         {
-          "title": "México busca que chips de Taiwán no inflen su superávit con EE.UU.",
+          "title": "US-China trade truce and chips",
           "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T19:25:15+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-busca-que-chips-de-taiwan-no-inflen-su-superavit-con-ee-uu",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-23T12:00:01+00:00",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
           "tags": [
-            "jp_semiconductor",
-            "market"
-          ]
-        },
-        {
-          "title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T18:18:09+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
-          "tags": [
-            "geopolitical",
             "jp_semiconductor",
             "market"
           ]
@@ -67,108 +56,97 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": -0.11,
+      "avgSentiment": 0.165,
       "negativeCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 2,
+      "positiveCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
-      "topPositiveTitle": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+      "topNegativeTitle": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
+      "topPositiveTitle": "US Stocks Rise Following Inflation Report: Markets Wrap",
       "items": [
         {
-          "title": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
+          "title": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-22T23:55:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-23T13:22:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
           "tags": [
-            "gold",
+            "jp_semiconductor",
             "market",
-            "us_broad"
+            "us_broad",
+            "us_growth"
           ]
         },
         {
-          "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+          "title": "US Stocks Rise Following Inflation Report: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T08:34:28+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
-          "tags": [
-            "fx",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
           "publishedAt": "2026-12-22T22:05:38+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
           "tags": [
             "market",
-            "rates",
             "us_broad"
           ]
         }
       ]
     },
     "us_growth": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
+      "avgSentiment": -0.5,
+      "negativeCount": 2,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "global_broad": {
-      "avgSentiment": 0.333,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 3,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-      "topPositiveTitle": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+      "topNegativeTitle": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
+      "topPositiveTitle": "Pepper International CEO Sees Bumpy Ride for Markets",
       "items": [
         {
-          "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+          "title": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T07:47:48+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+          "sentiment": "negative",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-23T13:22:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
           "tags": [
-            "commodity",
-            "geopolitical",
-            "global_broad",
-            "market"
+            "jp_semiconductor",
+            "market",
+            "us_broad",
+            "us_growth"
           ]
         },
         {
-          "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
+          "title": "Pepper International CEO Sees Bumpy Ride for Markets",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T07:37:56+00:00",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-23T17:53:56+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
           "tags": [
-            "global_broad",
-            "market"
+            "market",
+            "rates",
+            "us_growth"
           ]
-        },
+        }
+      ]
+    },
+    "global_broad": {
+      "avgSentiment": 1.0,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
+      "topPositiveTitle": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
+      "items": [
         {
-          "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+          "title": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 1.0,
@@ -183,30 +161,16 @@
       ]
     },
     "gold": {
-      "avgSentiment": -0.33,
-      "negativeCount": 1,
+      "avgSentiment": 0,
+      "negativeCount": 0,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
-      "topPositiveTitle": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
-      "items": [
-        {
-          "title": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-22T23:55:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-          "tags": [
-            "gold",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "reit": {
       "avgSentiment": 0,
@@ -236,25 +200,13 @@
       "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 4,
-      "sourceCount": 3,
-      "itemCount": 4,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "British Tin Can Fights for Its Own Survival",
-      "topPositiveTitle": "British Tin Can Fights for Its Own Survival",
+      "topNegativeTitle": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
+      "topPositiveTitle": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
       "items": [
-        {
-          "title": "British Tin Can Fights for Its Own Survival",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T08:17:23+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
-        },
         {
           "title": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
           "source": "Bloomberg Economics",
@@ -266,73 +218,69 @@
             "macro_risk",
             "market"
           ]
-        },
-        {
-          "title": "IMF Approves $1.6 Billion in Fresh Financing for Ukraine",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T19:13:25+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/imf-approves-1-6-billion-in-fresh-financing-for-ukraine",
-          "tags": [
-            "geopolitical",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
-          "source": "NHK 経済",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T06:31:52+00:00",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
-          "tags": [
-            "geopolitical",
-            "macro_risk",
-            "market"
-          ],
-          "titleJa": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”"
         }
       ]
     },
     "fx": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
-      "topPositiveTitle": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
-      "items": [
-        {
-          "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T08:34:28+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
-          "tags": [
-            "fx",
-            "market",
-            "us_broad"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "rates": {
-      "avgSentiment": 0.333,
-      "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 2,
+      "avgSentiment": 0.113,
+      "negativeCount": 3,
+      "positiveCount": 2,
+      "neutralCount": 1,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 6,
       "isStale": false,
-      "topNegativeTitle": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
+      "topNegativeTitle": "Pepper International CEO Sees Bumpy Ride for Markets",
       "topPositiveTitle": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
       "items": [
+        {
+          "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-23T17:53:56+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
+          "tags": [
+            "market",
+            "rates",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "US New-Home Sales Fall by More Than Expected",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-23T15:26:41+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/us-new-home-sales-fall-by-more-than-expected-video",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        },
+        {
+          "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-23T15:03:27+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        },
         {
           "title": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
           "source": "Bloomberg Economics",
@@ -346,25 +294,12 @@
           ]
         },
         {
-          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T22:05:38+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
+          "title": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
           "source": "Bloomberg Economics",
           "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-23T07:33:15+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-23T12:11:22+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
           "tags": [
             "market",
             "rates"
@@ -373,16 +308,28 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.057,
-      "negativeCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 3,
+      "avgSentiment": 0.113,
+      "negativeCount": 3,
+      "positiveCount": 2,
+      "neutralCount": 1,
       "sourceCount": 2,
       "itemCount": 6,
       "isStale": false,
-      "topNegativeTitle": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
-      "topPositiveTitle": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+      "topNegativeTitle": "Canada Economy Tracking Decline After October Expansion",
+      "topPositiveTitle": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
       "items": [
+        {
+          "title": "Canada Economy Tracking Decline After October Expansion",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-23T13:30:01+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/canada-economy-tracking-decline-after-october-expansion",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
         {
           "title": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
           "source": "Bloomberg Economics",
@@ -409,57 +356,42 @@
           ]
         },
         {
-          "title": "European Gas Fluctuates",
-          "source": "Bloomberg Markets",
+          "title": "The US Town at the Center of a Nuclear Future",
+          "source": "Bloomberg Economics",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T08:13:43+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+          "publishedAt": "2026-12-23T17:01:02+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-us-town-at-the-center-of-a-nuclear-future-video",
           "tags": [
             "commodity",
-            "geopolitical",
             "market"
           ]
         },
         {
-          "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
+          "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T07:51:04+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-23T17:21:47+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
           "tags": [
             "commodity",
             "geopolitical",
-            "market"
-          ]
-        },
-        {
-          "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T07:47:48+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "global_broad",
             "market"
           ]
         }
       ]
     },
     "geopolitical": {
-      "avgSentiment": -0.073,
+      "avgSentiment": 0.003,
       "negativeCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 7,
-      "sourceCount": 3,
-      "itemCount": 9,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
       "topNegativeTitle": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
-      "topPositiveTitle": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+      "topPositiveTitle": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
       "items": [
         {
           "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
@@ -487,37 +419,12 @@
           ]
         },
         {
-          "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+          "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T09:47:52+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
-          "tags": [
-            "geopolitical",
-            "market"
-          ]
-        },
-        {
-          "title": "European Gas Fluctuates",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T08:13:43+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "market"
-          ]
-        },
-        {
-          "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T07:51:04+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-23T17:21:47+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
           "tags": [
             "commodity",
             "geopolitical",

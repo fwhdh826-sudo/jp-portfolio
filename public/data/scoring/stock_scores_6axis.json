@@ -3,11 +3,11 @@
     "version": "v13.3",
     "kind": "stock_scores_6axis",
     "source": "scoring_orchestrator + data/fundamentals.json + public/data/returns.json",
-    "generated_at": "2026-12-22T18:05:31.066279+00:00",
+    "generated_at": "2026-12-23T18:02:04.693011+00:00",
     "not_for_trading": true,
     "note": "partial-real hybrid / not full real / not full generated / volatility_252d derived from returns.json / momentum and passthrough technical-deferred neutral / financial-sector bounded distortion documented"
   },
-  "last_updated": "2026-12-22T18:05:31.066279+00:00",
+  "last_updated": "2026-12-23T18:02:04.693011+00:00",
   "tickers": [
     "6098.T",
     "8306.T",
@@ -103,9 +103,9 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.5349699596820384,
+              "raw_value": 0.5353430766111925,
               "normalized": 0.0,
-              "description": "ボラティリティ 0.53 — 高ボラ（スコア0）"
+              "description": "ボラティリティ 0.54 — 高ボラ（スコア0）"
             },
             {
               "name": "beta_inverse",
@@ -367,9 +367,9 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.33779827759060604,
-              "normalized": 32.440344481878796,
-              "description": "ボラティリティ 0.34 — 標準水準（スコア32）"
+              "raw_value": 0.3374705168824419,
+              "normalized": 32.50589662351162,
+              "description": "ボラティリティ 0.34 — 標準水準（スコア33）"
             },
             {
               "name": "beta_inverse",
@@ -631,8 +631,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.48565306001794706,
-              "normalized": 2.8693879964105946,
+              "raw_value": 0.48565159218611337,
+              "normalized": 2.8696815627773304,
               "description": "ボラティリティ 0.49 — 高ボラ（スコア3）"
             },
             {
@@ -895,8 +895,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.3403716984382545,
-              "normalized": 31.92566031234911,
+              "raw_value": 0.3405329635190397,
+              "normalized": 31.893407296192052,
               "description": "ボラティリティ 0.34 — 標準水準（スコア32）"
             },
             {
@@ -1159,8 +1159,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.2155251426488448,
-              "normalized": 56.89497147023104,
+              "raw_value": 0.21580568734601088,
+              "normalized": 56.838862530797826,
               "description": "ボラティリティ 0.22 — 標準水準（スコア57）"
             },
             {
@@ -1423,9 +1423,9 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.3925179480202134,
-              "normalized": 21.496410395957327,
-              "description": "ボラティリティ 0.39 — 高ボラ（スコア21）"
+              "raw_value": 0.39239653174566785,
+              "normalized": 21.520693650866434,
+              "description": "ボラティリティ 0.39 — 高ボラ（スコア22）"
             },
             {
               "name": "beta_inverse",
@@ -1687,9 +1687,9 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.5951305993927223,
+              "raw_value": 0.5941518324272878,
               "normalized": 0.0,
-              "description": "ボラティリティ 0.60 — 高ボラ（スコア0）"
+              "description": "ボラティリティ 0.59 — 高ボラ（スコア0）"
             },
             {
               "name": "beta_inverse",
@@ -1951,8 +1951,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.4073301180227753,
-              "normalized": 18.533976395444938,
+              "raw_value": 0.40720796764250944,
+              "normalized": 18.558406471498117,
               "description": "ボラティリティ 0.41 — 高ボラ（スコア19）"
             },
             {
@@ -2215,7 +2215,7 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.8103917028014288,
+              "raw_value": 0.8097704190258203,
               "normalized": 0.0,
               "description": "ボラティリティ 0.81 — 高ボラ（スコア0）"
             },
@@ -2479,8 +2479,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.36154679594423933,
-              "normalized": 27.690640811152136,
+              "raw_value": 0.3611410608842906,
+              "normalized": 27.771787823141878,
               "description": "ボラティリティ 0.36 — 高ボラ（スコア28）"
             },
             {
@@ -2743,8 +2743,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.23253884695006588,
-              "normalized": 53.49223060998683,
+              "raw_value": 0.23254560406718072,
+              "normalized": 53.49087918656386,
               "description": "ボラティリティ 0.23 — 標準水準（スコア53）"
             },
             {
@@ -3007,8 +3007,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.21688545536896764,
-              "normalized": 56.62290892620647,
+              "raw_value": 0.21705636473445483,
+              "normalized": 56.58872705310903,
               "description": "ボラティリティ 0.22 — 標準水準（スコア57）"
             },
             {
@@ -3271,8 +3271,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.4363168143880936,
-              "normalized": 12.736637122381282,
+              "raw_value": 0.4366232476857928,
+              "normalized": 12.675350462841436,
               "description": "ボラティリティ 0.44 — 高ボラ（スコア13）"
             },
             {
@@ -3535,8 +3535,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.41836531842450275,
-              "normalized": 16.326936315099445,
+              "raw_value": 0.41838394427405734,
+              "normalized": 16.323211145188537,
               "description": "ボラティリティ 0.42 — 高ボラ（スコア16）"
             },
             {
@@ -3799,8 +3799,8 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.24812842214236538,
-              "normalized": 50.37431557152692,
+              "raw_value": 0.24799922562918264,
+              "normalized": 50.40015487416347,
               "description": "ボラティリティ 0.25 — 標準水準（スコア50）"
             },
             {
@@ -4063,7 +4063,7 @@
             {
               "name": "volatility_252d",
               "weight": 0.15,
-              "raw_value": 0.5379999909838968,
+              "raw_value": 0.5380648692063402,
               "normalized": 0.0,
               "description": "ボラティリティ 0.54 — 高ボラ（スコア0）"
             },
@@ -4259,7 +4259,7 @@
     "observation: momentum components and 4 passthrough (moat_score / earnings_stab / guidance / tam_expansion) are technical-deferred → scorer MISSING_RAW_VALUES neutral",
     "observation: financial-sector tickers may show bounded de_ratio/fcf_yield/equity_ratio distortion (documented hybrid limitation)",
     "observation: fundamentals snapshot generated_at=2026-05-19T16:52:29.781230+00:00",
-    "observation: returns snapshot generated_at=2026-12-22T18:05:09.374033"
+    "observation: returns snapshot generated_at=2026-12-23T18:01:45.509038"
   ],
   "status": "ok"
 }
