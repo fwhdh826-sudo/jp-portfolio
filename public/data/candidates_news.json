@@ -1,165 +1,89 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-24T10:43:54.087799+09:00",
-  "sourceUpdatedAt": "2026-12-24T01:30:00+00:00",
+  "updatedAt": "2026-12-24T19:46:47.180537+09:00",
+  "sourceUpdatedAt": "2026-12-24T10:45:01+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": 0,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "jp_semiconductor": {
-      "avgSentiment": 0.4,
+      "avgSentiment": -0.165,
       "negativeCount": 1,
-      "positiveCount": 3,
+      "positiveCount": 0,
       "neutralCount": 1,
       "sourceCount": 2,
-      "itemCount": 5,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
-      "topPositiveTitle": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
+      "topNegativeTitle": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+      "topPositiveTitle": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
       "items": [
         {
-          "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
-          "source": "Bloomberg Markets",
+          "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+          "source": "Bloomberg Economics",
           "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-23T03:49:04+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-24T04:17:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
           "tags": [
-            "jp_semiconductor",
+            "jp_broad",
             "market",
-            "us_broad"
+            "us_growth"
           ]
         },
         {
-          "title": "US and China Agree to Extend Trade Truce",
+          "title": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
+          "source": "NHK 経済",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-24T10:12:18+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
+          "tags": [
+            "jp_broad",
+            "market"
+          ],
+          "titleJa": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算"
+        }
+      ]
+    },
+    "jp_semiconductor": {
+      "avgSentiment": 0.0,
+      "negativeCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "US and China Play Truce or Dare With Chips and Rare Earths",
+      "topPositiveTitle": "US and China Play Truce or Dare With Chips and Rare Earths",
+      "items": [
+        {
+          "title": "US and China Play Truce or Dare With Chips and Rare Earths",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T00:49:59+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "US-China trade truce and chips",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-23T12:00:01+00:00",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
+          "publishedAt": "2026-12-24T07:10:58+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
           "tags": [
             "jp_semiconductor",
             "market"
-          ]
-        },
-        {
-          "title": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-23T22:23:07+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-          "tags": [
-            "jp_semiconductor",
-            "market"
-          ]
-        },
-        {
-          "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-23T13:22:28+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_broad",
-            "us_growth"
           ]
         }
       ]
     },
     "us_broad": {
-      "avgSentiment": 0.143,
-      "negativeCount": 3,
-      "positiveCount": 3,
-      "neutralCount": 1,
+      "avgSentiment": 1.0,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 7,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
-      "topPositiveTitle": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+      "topNegativeTitle": "Gold Advances as Traders Assess Fed Rate Path After US Data",
+      "topPositiveTitle": "Gold Advances as Traders Assess Fed Rate Path After US Data",
       "items": [
         {
-          "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.67,
-          "publishedAt": "2026-12-23T03:49:04+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-23T11:33:12+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-23T20:19:34+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-          "tags": [
-            "market",
-            "rates",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T23:55:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-          "tags": [
-            "gold",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+          "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.33,
+          "sentimentScore": 1.0,
           "publishedAt": "2026-12-24T00:06:52+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
           "tags": [
@@ -171,37 +95,38 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.417,
-      "negativeCount": 0,
+      "avgSentiment": 0.223,
+      "negativeCount": 1,
       "positiveCount": 2,
-      "neutralCount": 2,
+      "neutralCount": 0,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
-      "topPositiveTitle": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+      "topNegativeTitle": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+      "topPositiveTitle": "US Durable Goods Manufacturing Is Now Expanding in 49 States",
       "items": [
         {
-          "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T01:00:09+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+          "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-24T04:17:28+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
           "tags": [
+            "jp_broad",
             "market",
             "us_growth"
           ]
         },
         {
-          "title": "US and China Agree to Extend Trade Truce",
+          "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T00:49:59+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-23T22:23:07+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
           "tags": [
-            "jp_semiconductor",
+            "commodity",
             "market",
             "us_growth"
           ]
@@ -217,64 +142,50 @@
             "market",
             "us_growth"
           ]
-        },
-        {
-          "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-23T13:22:28+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-          "tags": [
-            "jp_semiconductor",
-            "market",
-            "us_broad",
-            "us_growth"
-          ]
         }
       ]
     },
     "global_broad": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "gold": {
-      "avgSentiment": 0.165,
-      "negativeCount": 0,
-      "positiveCount": 1,
       "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 2,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-      "topPositiveTitle": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "topNegativeTitle": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+      "topPositiveTitle": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
       "items": [
         {
-          "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
+          "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-22T23:55:51+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+          "publishedAt": "2026-12-24T07:05:37+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
           "tags": [
-            "gold",
-            "market",
-            "us_broad"
+            "global_broad",
+            "market"
           ]
-        },
+        }
+      ]
+    },
+    "gold": {
+      "avgSentiment": 1.0,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Gold Advances as Traders Assess Fed Rate Path After US Data",
+      "topPositiveTitle": "Gold Advances as Traders Assess Fed Rate Path After US Data",
+      "items": [
         {
-          "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+          "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.33,
+          "sentimentScore": 1.0,
           "publishedAt": "2026-12-24T00:06:52+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
           "tags": [
@@ -310,23 +221,51 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0.443,
       "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "positiveCount": 3,
+      "neutralCount": 0,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
-      "topPositiveTitle": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+      "topNegativeTitle": "Diverging Outlooks for European Equities in 2027",
+      "topPositiveTitle": "Big Short’s Michael Burry Places a Bet on British Housing Market",
       "items": [
         {
-          "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+          "title": "Diverging Outlooks for European Equities in 2027",
           "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T18:53:05+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T06:40:41+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "What Could Knock the Global Economy Off Course in 2027?",
+          "source": "Bloomberg Economics",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T05:00:17+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Big Short’s Michael Burry Places a Bet on British Housing Market",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-24T10:32:04+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
           "tags": [
             "macro_risk",
             "market"
@@ -335,15 +274,15 @@
       ]
     },
     "fx": {
-      "avgSentiment": 0.165,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
-      "positiveCount": 1,
+      "positiveCount": 0,
       "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 2,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
       "topNegativeTitle": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
-      "topPositiveTitle": "Yen Watchers Split on Prospect for Currency Rebound in 2027",
+      "topPositiveTitle": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
       "items": [
         {
           "title": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
@@ -356,31 +295,19 @@
             "fx",
             "market"
           ]
-        },
-        {
-          "title": "Yen Watchers Split on Prospect for Currency Rebound in 2027",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-23T06:22:52+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
-          "tags": [
-            "fx",
-            "market"
-          ]
         }
       ]
     },
     "rates": {
-      "avgSentiment": 0.144,
-      "negativeCount": 2,
-      "positiveCount": 2,
-      "neutralCount": 3,
-      "sourceCount": 2,
-      "itemCount": 7,
+      "avgSentiment": 0.085,
+      "negativeCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 2,
+      "sourceCount": 1,
+      "itemCount": 4,
       "isStale": false,
       "topNegativeTitle": "US New-Home Sales Drop to Lowest Level Since September 2022",
-      "topPositiveTitle": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
+      "topPositiveTitle": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
       "items": [
         {
           "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
@@ -392,19 +319,6 @@
           "tags": [
             "market",
             "rates"
-          ]
-        },
-        {
-          "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-23T20:19:34+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-          "tags": [
-            "market",
-            "rates",
-            "us_broad"
           ]
         },
         {
@@ -432,12 +346,12 @@
           ]
         },
         {
-          "title": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
+          "title": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
           "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T08:56:20+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says",
+          "sentiment": "positive",
+          "sentimentScore": 0.67,
+          "publishedAt": "2026-12-23T12:11:22+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
           "tags": [
             "market",
             "rates"
@@ -446,23 +360,23 @@
       ]
     },
     "commodity": {
-      "avgSentiment": -0.247,
-      "negativeCount": 3,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 4,
+      "avgSentiment": -0.001,
+      "negativeCount": 2,
+      "positiveCount": 3,
+      "neutralCount": 3,
+      "sourceCount": 3,
+      "itemCount": 8,
       "isStale": false,
-      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 24",
-      "topPositiveTitle": "The US Town at the Center of a Nuclear Future",
+      "topNegativeTitle": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+      "topPositiveTitle": "Diverging Outlooks for European Equities in 2027",
       "items": [
         {
-          "title": "Latest Oil Market News and Analysis for Dec. 24",
+          "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
           "source": "Bloomberg Markets",
           "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-23T23:10:41+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+          "sentimentScore": -0.67,
+          "publishedAt": "2026-12-24T07:38:19+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
           "tags": [
             "commodity",
             "market"
@@ -481,14 +395,28 @@
           ]
         },
         {
-          "title": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-23T02:56:31+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales",
+          "title": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
+          "source": "NHK 経済",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-24T07:11:00+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
           "tags": [
             "commodity",
+            "market"
+          ],
+          "titleJa": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整"
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 24",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T23:10:41+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+          "tags": [
+            "commodity",
+            "geopolitical",
             "market"
           ]
         },
@@ -507,16 +435,58 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0,
+      "avgSentiment": 0.22,
       "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
+      "positiveCount": 2,
+      "neutralCount": 1,
+      "sourceCount": 2,
+      "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
+      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 24",
+      "topPositiveTitle": "Diverging Outlooks for European Equities in 2027",
+      "items": [
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 24",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-23T23:10:41+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "market"
+          ]
+        },
+        {
+          "title": "Diverging Outlooks for European Equities in 2027",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T06:40:41+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "What Could Knock the Global Economy Off Course in 2027?",
+          "source": "Bloomberg Economics",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T05:00:17+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        }
+      ]
     }
   },
   "meta": {
