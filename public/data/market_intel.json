@@ -1,18 +1,23 @@
 {
-  "fetched_at": "2026-12-23T18:01:46Z",
+  "fetched_at": "2026-12-24T17:51:57Z",
   "source": "yfinance_hybrid",
-  "vix": 16.14,
-  "nikkei_5d_return": 0.04695,
-  "nikkei_60ma": 62415.9,
-  "nikkei_200ma": 62640.0,
-  "sp500_dd_30d": -0.035773,
-  "usdjpy": 161.71,
+  "vix": 14.96,
+  "nikkei_5d_return": 0.037281,
+  "nikkei_60ma": 62238.1,
+  "nikkei_200ma": 62658.1,
+  "sp500_dd_30d": -0.021952,
+  "usdjpy": 161.89,
   "risk_level": "medium",
   "signals": [
     {
       "tag": "デスクロス",
       "strength": "moderate",
       "direction": "negative"
+    },
+    {
+      "tag": "低VIX",
+      "strength": "weak",
+      "direction": "positive"
     },
     {
       "tag": "円安",
@@ -26,21 +31,23 @@
     }
   ],
   "narrative": {
-    "headline": "リスクレベル: 中程度リスク — VIX 16.1 / USD/JPY 161.7円",
+    "headline": "リスクレベル: 中程度リスク — VIX 15.0 / USD/JPY 161.9円",
     "body_lines": [
-      "VIX 16.1 / 日経5日 +4.7% / USD/JPY 161.7",
+      "VIX 15.0 / 日経5日 +3.7% / USD/JPY 161.9",
       "リスクレベル: 中程度リスク",
       "↓ デスクロス（moderate）",
+      "↑ 低VIX（weak）",
       "↑ 円安（strong）",
       "↑ 短期急騰（moderate）"
     ],
     "keywords_summary": [
       "デスクロス",
+      "低VIX",
       "円安",
       "短期急騰"
     ],
     "sentiment_label": "bullish",
-    "sentiment_score": 62.0,
+    "sentiment_score": 67.0,
     "method": "rule_based"
   },
   "sources_status": {

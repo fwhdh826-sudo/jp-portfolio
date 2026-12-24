@@ -3,11 +3,11 @@
     "schemaVersion": "regime-state-1",
     "kind": "live_regime_state",
     "not_for_trading": false,
-    "generatedAt": "2026-12-24T01:43:54.141271+00:00",
+    "generatedAt": "2026-12-24T17:52:19.000194+00:00",
     "source": "public/data/market_intel.json"
   },
   "regime_state": {
-    "timestamp": "2026-12-24T01:43:54.155903+00:00",
+    "timestamp": "2026-12-24T17:52:19.017641+00:00",
     "current_regime": "bull_calm",
     "consensus": 0.6666666666666666,
     "raw_consensus": 0.6666666666666666,
@@ -18,7 +18,7 @@
       "rule_based": "bull_calm",
       "hmm": [
         "bull_calm",
-        0.9966510774587062
+        0.997460877589213
       ],
       "llm": {
         "regime": "uncertain",
@@ -56,11 +56,11 @@
     "hmm_is_surrogate": true,
     "llm_is_stub": true,
     "market_data_snapshot": {
-      "vix": 16.14,
-      "nikkei_5d_return": 0.04695,
-      "nikkei_60ma": 62415.9,
-      "nikkei_200ma": 62640.0,
-      "sp500_dd_30d": -0.035773
+      "vix": 14.96,
+      "nikkei_5d_return": 0.037281,
+      "nikkei_60ma": 62238.1,
+      "nikkei_200ma": 62658.1,
+      "sp500_dd_30d": -0.021952
     },
     "run_date": "2026-12-24",
     "regime_changed_at": null,
