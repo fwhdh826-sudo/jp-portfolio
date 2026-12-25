@@ -1,16 +1,16 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-25T10:37:00.436430+09:00",
-  "sourceUpdatedAt": "2026-12-25T00:55:57+00:00",
+  "updatedAt": "2026-12-26T02:53:09.202398+09:00",
+  "sourceUpdatedAt": "2026-12-25T15:58:30+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": -0.083,
-      "negativeCount": 2,
+      "avgSentiment": 0.0,
+      "negativeCount": 1,
       "positiveCount": 1,
-      "neutralCount": 1,
-      "sourceCount": 3,
-      "itemCount": 4,
+      "neutralCount": 0,
+      "sourceCount": 2,
+      "itemCount": 2,
       "isStale": false,
       "topNegativeTitle": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
       "topPositiveTitle": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
@@ -29,32 +29,6 @@
           ]
         },
         {
-          "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
-          "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-24T04:17:28+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-          "tags": [
-            "jp_broad",
-            "market",
-            "us_growth"
-          ]
-        },
-        {
-          "title": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
-          "source": "NHK 経済",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T10:12:18+00:00",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
-          "tags": [
-            "jp_broad",
-            "market"
-          ],
-          "titleJa": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算"
-        },
-        {
           "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
@@ -70,16 +44,29 @@
       ]
     },
     "jp_semiconductor": {
-      "avgSentiment": 0.51,
+      "avgSentiment": 0.177,
       "negativeCount": 0,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "sourceCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 2,
+      "sourceCount": 2,
       "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-      "topPositiveTitle": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+      "topNegativeTitle": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+      "topPositiveTitle": "Bloomberg News Now",
       "items": [
+        {
+          "title": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-25T00:32:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
+          "tags": [
+            "jp_semiconductor",
+            "market",
+            "us_growth"
+          ]
+        },
         {
           "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
           "source": "Bloomberg Markets",
@@ -106,28 +93,16 @@
             "market",
             "us_broad"
           ]
-        },
-        {
-          "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 1.0,
-          "publishedAt": "2026-12-24T15:41:47+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-          "tags": [
-            "jp_semiconductor",
-            "market"
-          ]
         }
       ]
     },
     "us_broad": {
-      "avgSentiment": 0.366,
+      "avgSentiment": 0.458,
       "negativeCount": 0,
       "positiveCount": 3,
-      "neutralCount": 2,
+      "neutralCount": 1,
       "sourceCount": 1,
-      "itemCount": 5,
+      "itemCount": 4,
       "isStale": false,
       "topNegativeTitle": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
       "topPositiveTitle": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
@@ -139,18 +114,6 @@
           "sentimentScore": 0.0,
           "publishedAt": "2026-12-24T18:14:50+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "Stocks edge higher following US-China trade truce extension",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T16:16:58+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
           "tags": [
             "market",
             "us_broad"
@@ -202,24 +165,36 @@
     },
     "us_growth": {
       "avgSentiment": 0.333,
-      "negativeCount": 1,
+      "negativeCount": 0,
       "positiveCount": 2,
-      "neutralCount": 0,
+      "neutralCount": 2,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+      "topNegativeTitle": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
       "topPositiveTitle": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
       "items": [
         {
-          "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+          "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
           "source": "Bloomberg Economics",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-24T04:17:28+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-25T04:14:17+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
           "tags": [
-            "jp_broad",
+            "market",
+            "us_growth"
+          ]
+        },
+        {
+          "title": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+          "source": "Bloomberg Economics",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-25T00:32:32+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
+          "tags": [
+            "jp_semiconductor",
             "market",
             "us_growth"
           ]
@@ -255,14 +230,26 @@
     "global_broad": {
       "avgSentiment": 1.0,
       "negativeCount": 0,
-      "positiveCount": 1,
+      "positiveCount": 2,
       "neutralCount": 0,
       "sourceCount": 1,
-      "itemCount": 1,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-      "topPositiveTitle": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "topNegativeTitle": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+      "topPositiveTitle": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
       "items": [
+        {
+          "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-25T05:08:12+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+          "tags": [
+            "global_broad",
+            "market"
+          ]
+        },
         {
           "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
           "source": "Bloomberg Markets",
@@ -329,23 +316,23 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": 0.33,
+      "avgSentiment": 0.0,
       "negativeCount": 0,
-      "positiveCount": 1,
-      "neutralCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "What Could Knock the Global Economy Off Course in 2027?",
-      "topPositiveTitle": "What Could Knock the Global Economy Off Course in 2027?",
+      "topNegativeTitle": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "topPositiveTitle": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
       "items": [
         {
-          "title": "What Could Knock the Global Economy Off Course in 2027?",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-24T05:00:17+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
+          "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-25T11:10:06+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
           "tags": [
             "commodity",
             "geopolitical",
@@ -369,15 +356,27 @@
     },
     "rates": {
       "avgSentiment": -0.33,
-      "negativeCount": 1,
+      "negativeCount": 2,
       "positiveCount": 0,
       "neutralCount": 0,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "sourceCount": 2,
+      "itemCount": 2,
       "isStale": false,
-      "topNegativeTitle": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
-      "topPositiveTitle": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+      "topNegativeTitle": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "topPositiveTitle": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
       "items": [
+        {
+          "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+          "source": "Bloomberg Markets",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-25T11:06:16+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+          "tags": [
+            "market",
+            "rates"
+          ]
+        },
         {
           "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
           "source": "Bloomberg Economics",
@@ -394,52 +393,29 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.166,
+      "avgSentiment": 0.208,
       "negativeCount": 0,
-      "positiveCount": 3,
-      "neutralCount": 4,
-      "sourceCount": 3,
-      "itemCount": 7,
+      "positiveCount": 2,
+      "neutralCount": 2,
+      "sourceCount": 1,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "topNegativeTitle": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
       "topPositiveTitle": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
       "items": [
         {
-          "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+          "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
           "source": "Bloomberg Markets",
           "sentiment": "neutral",
           "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T22:48:39+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+          "publishedAt": "2026-12-25T11:10:06+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
           "tags": [
             "commodity",
+            "geopolitical",
+            "macro_risk",
             "market"
           ]
-        },
-        {
-          "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-          "source": "Bloomberg Markets",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T13:04:22+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-          "tags": [
-            "commodity",
-            "market"
-          ]
-        },
-        {
-          "title": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
-          "source": "NHK 経済",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T07:11:00+00:00",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
-          "tags": [
-            "commodity",
-            "market"
-          ],
-          "titleJa": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整"
         },
         {
           "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -465,6 +441,20 @@
             "commodity",
             "geopolitical",
             "jp_semiconductor",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.5,
+          "publishedAt": "2026-12-24T00:06:52+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+          "tags": [
+            "commodity",
+            "gold",
             "market",
             "us_broad"
           ]
@@ -472,16 +462,42 @@
       ]
     },
     "geopolitical": {
-      "avgSentiment": 0.22,
+      "avgSentiment": 0.083,
       "negativeCount": 0,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "positiveCount": 1,
+      "neutralCount": 3,
+      "sourceCount": 1,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 24",
+      "topNegativeTitle": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
       "topPositiveTitle": "Bloomberg News Now",
       "items": [
+        {
+          "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-25T11:10:06+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "macro_risk",
+            "market"
+          ]
+        },
+        {
+          "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-25T08:04:38+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+          "tags": [
+            "geopolitical",
+            "market"
+          ]
+        },
         {
           "title": "Latest Oil Market News and Analysis for Dec. 24",
           "source": "Bloomberg Markets",
@@ -508,20 +524,6 @@
             "jp_semiconductor",
             "market",
             "us_broad"
-          ]
-        },
-        {
-          "title": "What Could Knock the Global Economy Off Course in 2027?",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
-          "sentimentScore": 0.33,
-          "publishedAt": "2026-12-24T05:00:17+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
-          "tags": [
-            "commodity",
-            "geopolitical",
-            "macro_risk",
-            "market"
           ]
         }
       ]
