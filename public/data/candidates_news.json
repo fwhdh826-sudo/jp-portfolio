@@ -1,20 +1,33 @@
 {
   "schemaVersion": "candidates-news-1",
-  "updatedAt": "2026-12-25T02:52:18.928659+09:00",
-  "sourceUpdatedAt": "2026-12-24T16:16:58+00:00",
+  "updatedAt": "2026-12-25T10:37:00.436430+09:00",
+  "sourceUpdatedAt": "2026-12-25T00:55:57+00:00",
   "staleThresholdHours": 24,
   "assetClassNews": {
     "jp_broad": {
-      "avgSentiment": -0.165,
-      "negativeCount": 1,
-      "positiveCount": 0,
+      "avgSentiment": -0.083,
+      "negativeCount": 2,
+      "positiveCount": 1,
       "neutralCount": 1,
-      "sourceCount": 2,
-      "itemCount": 2,
+      "sourceCount": 3,
+      "itemCount": 4,
       "isStale": false,
-      "topNegativeTitle": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
-      "topPositiveTitle": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
+      "topNegativeTitle": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+      "topPositiveTitle": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
       "items": [
+        {
+          "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+          "source": "Bloomberg Economics",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-24T23:33:42+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
+          "tags": [
+            "jp_broad",
+            "market",
+            "rates"
+          ]
+        },
         {
           "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
           "source": "Bloomberg Economics",
@@ -40,44 +53,58 @@
             "market"
           ],
           "titleJa": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算"
+        },
+        {
+          "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T23:31:33+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+          "tags": [
+            "jp_broad",
+            "market",
+            "us_growth"
+          ]
         }
       ]
     },
     "jp_semiconductor": {
-      "avgSentiment": 0.333,
-      "negativeCount": 1,
+      "avgSentiment": 0.51,
+      "negativeCount": 0,
       "positiveCount": 2,
-      "neutralCount": 0,
+      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 3,
       "isStale": false,
-      "topNegativeTitle": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+      "topNegativeTitle": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
       "topPositiveTitle": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
       "items": [
         {
-          "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+          "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
           "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-24T13:23:26+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+          "sentiment": "positive",
+          "sentimentScore": 0.2,
+          "publishedAt": "2026-12-24T03:02:48+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
           "tags": [
             "jp_semiconductor",
-            "macro_risk",
             "market"
           ]
         },
         {
-          "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
+          "title": "Bloomberg News Now",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-24T13:03:23+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
+          "publishedAt": "2026-12-24T20:00:49+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
           "tags": [
+            "commodity",
             "geopolitical",
             "jp_semiconductor",
-            "market"
+            "market",
+            "us_broad"
           ]
         },
         {
@@ -95,16 +122,28 @@
       ]
     },
     "us_broad": {
-      "avgSentiment": 0.468,
+      "avgSentiment": 0.366,
       "negativeCount": 0,
-      "positiveCount": 2,
+      "positiveCount": 3,
       "neutralCount": 2,
       "sourceCount": 1,
-      "itemCount": 4,
+      "itemCount": 5,
       "isStale": false,
-      "topNegativeTitle": "Stocks edge higher following US-China trade truce extension",
-      "topPositiveTitle": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
+      "topNegativeTitle": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+      "topPositiveTitle": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
       "items": [
+        {
+          "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-24T18:14:50+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+          "tags": [
+            "market",
+            "us_broad"
+          ]
+        },
         {
           "title": "Stocks edge higher following US-China trade truce extension",
           "source": "Bloomberg Markets",
@@ -118,10 +157,25 @@
           ]
         },
         {
-          "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+          "title": "Bloomberg News Now",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.2,
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T20:00:49+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+          "tags": [
+            "commodity",
+            "geopolitical",
+            "jp_semiconductor",
+            "market",
+            "us_broad"
+          ]
+        },
+        {
+          "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.5,
           "publishedAt": "2026-12-24T00:06:52+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
           "tags": [
@@ -132,19 +186,7 @@
           ]
         },
         {
-          "title": "Stocks pare gains after final inflation print of the year",
-          "source": "Bloomberg Markets",
-          "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-24T14:38:22+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-          "tags": [
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
+          "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 1.0,
@@ -159,7 +201,7 @@
       ]
     },
     "us_growth": {
-      "avgSentiment": 0.447,
+      "avgSentiment": 0.333,
       "negativeCount": 1,
       "positiveCount": 2,
       "neutralCount": 0,
@@ -167,7 +209,7 @@
       "itemCount": 3,
       "isStale": false,
       "topNegativeTitle": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
-      "topPositiveTitle": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
+      "topPositiveTitle": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
       "items": [
         {
           "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
@@ -183,19 +225,20 @@
           ]
         },
         {
-          "title": "US Durable Goods Manufacturing Is Now Expanding in 49 States",
-          "source": "Bloomberg Economics",
+          "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+          "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.67,
-          "publishedAt": "2026-12-23T18:43:19+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states",
+          "sentimentScore": 0.33,
+          "publishedAt": "2026-12-24T23:31:33+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
           "tags": [
+            "jp_broad",
             "market",
             "us_growth"
           ]
         },
         {
-          "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
+          "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 1.0,
@@ -210,33 +253,46 @@
       ]
     },
     "global_broad": {
-      "avgSentiment": 0,
+      "avgSentiment": 1.0,
       "negativeCount": 0,
-      "positiveCount": 0,
+      "positiveCount": 1,
       "neutralCount": 0,
-      "sourceCount": 0,
-      "itemCount": 0,
-      "isStale": false,
-      "topNegativeTitle": null,
-      "topPositiveTitle": null,
-      "items": []
-    },
-    "gold": {
-      "avgSentiment": 0.2,
-      "negativeCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 1,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
-      "topPositiveTitle": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+      "topNegativeTitle": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "topPositiveTitle": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
       "items": [
         {
-          "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+          "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.2,
+          "sentimentScore": 1.0,
+          "publishedAt": "2026-12-24T10:31:09+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+          "tags": [
+            "global_broad",
+            "market"
+          ]
+        }
+      ]
+    },
+    "gold": {
+      "avgSentiment": 0.5,
+      "negativeCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 1,
+      "itemCount": 1,
+      "isStale": false,
+      "topNegativeTitle": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+      "topPositiveTitle": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+      "items": [
+        {
+          "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+          "source": "Bloomberg Markets",
+          "sentiment": "positive",
+          "sentimentScore": 0.5,
           "publishedAt": "2026-12-24T00:06:52+00:00",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
           "tags": [
@@ -273,41 +329,16 @@
       "items": []
     },
     "macro_risk": {
-      "avgSentiment": -0.11,
-      "negativeCount": 2,
+      "avgSentiment": 0.33,
+      "negativeCount": 0,
       "positiveCount": 1,
       "neutralCount": 0,
-      "sourceCount": 2,
-      "itemCount": 3,
+      "sourceCount": 1,
+      "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+      "topNegativeTitle": "What Could Knock the Global Economy Off Course in 2027?",
       "topPositiveTitle": "What Could Knock the Global Economy Off Course in 2027?",
       "items": [
-        {
-          "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-24T13:23:26+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-          "tags": [
-            "jp_semiconductor",
-            "macro_risk",
-            "market"
-          ]
-        },
-        {
-          "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-          "source": "Bloomberg Markets",
-          "sentiment": "negative",
-          "sentimentScore": -0.33,
-          "publishedAt": "2026-12-24T13:00:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-          "tags": [
-            "macro_risk",
-            "market"
-          ]
-        },
         {
           "title": "What Could Knock the Global Economy Off Course in 2027?",
           "source": "Bloomberg Economics",
@@ -325,49 +356,37 @@
       ]
     },
     "fx": {
-      "avgSentiment": 0.0,
+      "avgSentiment": 0,
       "negativeCount": 0,
       "positiveCount": 0,
-      "neutralCount": 1,
-      "sourceCount": 1,
-      "itemCount": 1,
+      "neutralCount": 0,
+      "sourceCount": 0,
+      "itemCount": 0,
       "isStale": false,
-      "topNegativeTitle": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
-      "topPositiveTitle": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
-      "items": [
-        {
-          "title": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
-          "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-23T23:36:15+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/takaichi-s-record-budget-allays-bond-fears-while-risks-remain",
-          "tags": [
-            "fx",
-            "market"
-          ]
-        }
-      ]
+      "topNegativeTitle": null,
+      "topPositiveTitle": null,
+      "items": []
     },
     "rates": {
-      "avgSentiment": 0.0,
-      "negativeCount": 0,
+      "avgSentiment": -0.33,
+      "negativeCount": 1,
       "positiveCount": 0,
-      "neutralCount": 1,
+      "neutralCount": 0,
       "sourceCount": 1,
       "itemCount": 1,
       "isStale": false,
-      "topNegativeTitle": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
-      "topPositiveTitle": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
+      "topNegativeTitle": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+      "topPositiveTitle": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
       "items": [
         {
-          "title": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
+          "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
           "source": "Bloomberg Economics",
-          "sentiment": "neutral",
-          "sentimentScore": 0.0,
-          "publishedAt": "2026-12-24T01:05:00+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion",
+          "sentiment": "negative",
+          "sentimentScore": -0.33,
+          "publishedAt": "2026-12-24T23:33:42+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
           "tags": [
+            "jp_broad",
             "market",
             "rates"
           ]
@@ -375,16 +394,28 @@
       ]
     },
     "commodity": {
-      "avgSentiment": 0.106,
+      "avgSentiment": 0.166,
       "negativeCount": 0,
-      "positiveCount": 1,
+      "positiveCount": 3,
       "neutralCount": 4,
       "sourceCount": 3,
-      "itemCount": 5,
+      "itemCount": 7,
       "isStale": false,
-      "topNegativeTitle": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-      "topPositiveTitle": "What Could Knock the Global Economy Off Course in 2027?",
+      "topNegativeTitle": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "topPositiveTitle": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
       "items": [
+        {
+          "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+          "source": "Bloomberg Markets",
+          "sentiment": "neutral",
+          "sentimentScore": 0.0,
+          "publishedAt": "2026-12-24T22:48:39+00:00",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+          "tags": [
+            "commodity",
+            "market"
+          ]
+        },
         {
           "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
           "source": "Bloomberg Markets",
@@ -424,31 +455,18 @@
           ]
         },
         {
-          "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+          "title": "Bloomberg News Now",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
-          "sentimentScore": 0.2,
-          "publishedAt": "2026-12-24T00:06:52+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-          "tags": [
-            "commodity",
-            "gold",
-            "market",
-            "us_broad"
-          ]
-        },
-        {
-          "title": "What Could Knock the Global Economy Off Course in 2027?",
-          "source": "Bloomberg Economics",
-          "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-24T05:00:17+00:00",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
+          "publishedAt": "2026-12-24T20:00:49+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
           "tags": [
             "commodity",
             "geopolitical",
-            "macro_risk",
-            "market"
+            "jp_semiconductor",
+            "market",
+            "us_broad"
           ]
         }
       ]
@@ -462,7 +480,7 @@
       "itemCount": 3,
       "isStale": false,
       "topNegativeTitle": "Latest Oil Market News and Analysis for Dec. 24",
-      "topPositiveTitle": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
+      "topPositiveTitle": "Bloomberg News Now",
       "items": [
         {
           "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -478,16 +496,18 @@
           ]
         },
         {
-          "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
+          "title": "Bloomberg News Now",
           "source": "Bloomberg Markets",
           "sentiment": "positive",
           "sentimentScore": 0.33,
-          "publishedAt": "2026-12-24T13:03:23+00:00",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
+          "publishedAt": "2026-12-24T20:00:49+00:00",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
           "tags": [
+            "commodity",
             "geopolitical",
             "jp_semiconductor",
-            "market"
+            "market",
+            "us_broad"
           ]
         },
         {
